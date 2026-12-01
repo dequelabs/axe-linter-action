@@ -36,7 +36,8 @@ jobs:
         with:
           node-version-file: .nvmrc
       - name: Install Dependencies
-        run: pnpm install --frozen-lockfile
+        # Skip `prepare`: it wires up the repo's pre-commit hooks, which would rebuild dist into the formatting commit.
+        run: pnpm install --frozen-lockfile --ignore-scripts
       - name: Run Prettier
         run: pnpm fmt
       - name: Commit Formatting Changes
