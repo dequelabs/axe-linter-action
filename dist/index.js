@@ -28841,39 +28841,39 @@ module.exports = {
 
 /***/ }),
 
-/***/ 7686:
+/***/ 6126:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 var __webpack_unused_export__;
 
 
-const Client = __nccwpck_require__(6935)
-const Dispatcher = __nccwpck_require__(273)
-const Pool = __nccwpck_require__(7638)
-const BalancedPool = __nccwpck_require__(3871)
-const RoundRobinPool = __nccwpck_require__(1014)
-const Agent = __nccwpck_require__(2187)
-const Dispatcher1Wrapper = __nccwpck_require__(6568)
-const ProxyAgent = __nccwpck_require__(1670)
-const Socks5ProxyAgent = __nccwpck_require__(3109)
-const EnvHttpProxyAgent = __nccwpck_require__(8259)
-const RetryAgent = __nccwpck_require__(448)
-const H2CClient = __nccwpck_require__(9169)
-const errors = __nccwpck_require__(8953)
-const util = __nccwpck_require__(8085)
+const Client = __nccwpck_require__(2863)
+const Dispatcher = __nccwpck_require__(7849)
+const Pool = __nccwpck_require__(8670)
+const BalancedPool = __nccwpck_require__(8583)
+const RoundRobinPool = __nccwpck_require__(3614)
+const Agent = __nccwpck_require__(8595)
+const Dispatcher1Wrapper = __nccwpck_require__(7344)
+const ProxyAgent = __nccwpck_require__(4030)
+const Socks5ProxyAgent = __nccwpck_require__(8637)
+const EnvHttpProxyAgent = __nccwpck_require__(4299)
+const RetryAgent = __nccwpck_require__(2776)
+const H2CClient = __nccwpck_require__(4457)
+const errors = __nccwpck_require__(9377)
+const util = __nccwpck_require__(2698)
 const { InvalidArgumentError } = errors
-const api = __nccwpck_require__(3433)
-const buildConnector = __nccwpck_require__(4458)
-const MockClient = __nccwpck_require__(1391)
-const { MockCallHistory, MockCallHistoryLog } = __nccwpck_require__(2529)
-const MockAgent = __nccwpck_require__(1683)
-const MockPool = __nccwpck_require__(6846)
-const SnapshotAgent = __nccwpck_require__(6057)
-const mockErrors = __nccwpck_require__(4235)
-const RetryHandler = __nccwpck_require__(1406)
-const { getGlobalDispatcher, setGlobalDispatcher } = __nccwpck_require__(2335)
-const DecoratorHandler = __nccwpck_require__(5405)
-const RedirectHandler = __nccwpck_require__(7128)
+const api = __nccwpck_require__(1758)
+const buildConnector = __nccwpck_require__(7570)
+const MockClient = __nccwpck_require__(2711)
+const { MockCallHistory, MockCallHistoryLog } = __nccwpck_require__(3881)
+const MockAgent = __nccwpck_require__(7083)
+const MockPool = __nccwpck_require__(5686)
+const SnapshotAgent = __nccwpck_require__(7713)
+const mockErrors = __nccwpck_require__(4131)
+const RetryHandler = __nccwpck_require__(374)
+const { getGlobalDispatcher, setGlobalDispatcher } = __nccwpck_require__(5367)
+const DecoratorHandler = __nccwpck_require__(5029)
+const RedirectHandler = __nccwpck_require__(4320)
 
 Object.assign(Dispatcher.prototype, api)
 
@@ -28894,21 +28894,21 @@ __webpack_unused_export__ = RetryHandler
 __webpack_unused_export__ = DecoratorHandler
 __webpack_unused_export__ = RedirectHandler
 __webpack_unused_export__ = {
-  redirect: __nccwpck_require__(9700),
-  responseError: __nccwpck_require__(6528),
-  retry: __nccwpck_require__(8156),
-  dump: __nccwpck_require__(402),
-  dns: __nccwpck_require__(4717),
-  cache: __nccwpck_require__(8256),
-  decompress: __nccwpck_require__(4719),
-  deduplicate: __nccwpck_require__(8102)
+  redirect: __nccwpck_require__(7148),
+  responseError: __nccwpck_require__(5192),
+  retry: __nccwpck_require__(5316),
+  dump: __nccwpck_require__(1706),
+  dns: __nccwpck_require__(3525),
+  cache: __nccwpck_require__(1624),
+  decompress: __nccwpck_require__(5815),
+  deduplicate: __nccwpck_require__(9038)
 }
 
 __webpack_unused_export__ = {
-  MemoryCacheStore: __nccwpck_require__(9191)
+  MemoryCacheStore: __nccwpck_require__(2063)
 }
 
-const SqliteCacheStore = __nccwpck_require__(6068)
+const SqliteCacheStore = __nccwpck_require__(1292)
 __webpack_unused_export__ = SqliteCacheStore
 
 __webpack_unused_export__ = buildConnector
@@ -28970,7 +28970,7 @@ function makeDispatcher (fn) {
 module.exports.bj = setGlobalDispatcher
 __webpack_unused_export__ = getGlobalDispatcher
 
-const fetchImpl = (__nccwpck_require__(6564).fetch)
+const fetchImpl = (__nccwpck_require__(7532).fetch)
 
 // Capture __filename at module load time for stack trace augmentation.
 // This may be undefined when bundled in environments like Node.js internals.
@@ -29010,22 +29010,22 @@ module.exports.hd = function fetch (init, options = undefined) {
     throw err
   })
 }
-module.exports.Headers = __nccwpck_require__(742).Headers
-module.exports.Response = __nccwpck_require__(205).Response
-module.exports.Request = __nccwpck_require__(9385).Request
-module.exports.FormData = __nccwpck_require__(6512).FormData
+module.exports.Headers = __nccwpck_require__(9406).Headers
+module.exports.Response = __nccwpck_require__(3317).Response
+module.exports.Request = __nccwpck_require__(9697).Request
+module.exports.FormData = __nccwpck_require__(8280).FormData
 
-const { setGlobalOrigin, getGlobalOrigin } = __nccwpck_require__(5229)
+const { setGlobalOrigin, getGlobalOrigin } = __nccwpck_require__(3685)
 
 __webpack_unused_export__ = setGlobalOrigin
 __webpack_unused_export__ = getGlobalOrigin
 
-const { CacheStorage } = __nccwpck_require__(67)
-const { kConstruct } = __nccwpck_require__(1737)
+const { CacheStorage } = __nccwpck_require__(1083)
+const { kConstruct } = __nccwpck_require__(4177)
 
 __webpack_unused_export__ = new CacheStorage(kConstruct)
 
-const { deleteCookie, getCookies, getSetCookies, setCookie, parseCookie } = __nccwpck_require__(1079)
+const { deleteCookie, getCookies, getSetCookies, setCookie, parseCookie } = __nccwpck_require__(7967)
 
 __webpack_unused_export__ = deleteCookie
 __webpack_unused_export__ = getCookies
@@ -29033,21 +29033,21 @@ __webpack_unused_export__ = getSetCookies
 __webpack_unused_export__ = setCookie
 __webpack_unused_export__ = parseCookie
 
-const { parseMIMEType, serializeAMimeType } = __nccwpck_require__(198)
+const { parseMIMEType, serializeAMimeType } = __nccwpck_require__(6398)
 
 __webpack_unused_export__ = parseMIMEType
 __webpack_unused_export__ = serializeAMimeType
 
-const { CloseEvent, ErrorEvent, MessageEvent } = __nccwpck_require__(2598)
-const { WebSocket, ping } = __nccwpck_require__(7568)
+const { CloseEvent, ErrorEvent, MessageEvent } = __nccwpck_require__(1278)
+const { WebSocket, ping } = __nccwpck_require__(6072)
 module.exports.kb = WebSocket
 module.exports.rd = CloseEvent
 module.exports.NN = ErrorEvent
 module.exports.aM = MessageEvent
 __webpack_unused_export__ = ping
 
-/* unused reexport */ __nccwpck_require__(9843).WebSocketStream
-/* unused reexport */ __nccwpck_require__(4389).WebSocketError
+/* unused reexport */ __nccwpck_require__(6747).WebSocketStream
+/* unused reexport */ __nccwpck_require__(909).WebSocketError
 
 __webpack_unused_export__ = makeDispatcher(api.request)
 __webpack_unused_export__ = makeDispatcher(api.stream)
@@ -29063,7 +29063,7 @@ __webpack_unused_export__ = MockAgent
 __webpack_unused_export__ = SnapshotAgent
 __webpack_unused_export__ = mockErrors
 
-const { EventSource } = __nccwpck_require__(5187)
+const { EventSource } = __nccwpck_require__(2488)
 
 module.exports.GD = EventSource
 
@@ -29085,22 +29085,24 @@ __webpack_unused_export__ = install
 
 /***/ }),
 
-/***/ 6760:
+/***/ 6800:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
-const { addAbortListener } = __nccwpck_require__(8085)
-const { RequestAbortedError } = __nccwpck_require__(8953)
+const { addAbortListener } = __nccwpck_require__(2698)
+const { RequestAbortedError } = __nccwpck_require__(9377)
+const { kQueuedAbort } = __nccwpck_require__(4177)
 
 const kListener = Symbol('kListener')
 const kSignal = Symbol('kSignal')
 
 function abort (self) {
+  // Keep the reason even when abort is set: a queued request that cannot be
+  // taken out of its queue is aborted once it starts.
+  self.reason = self[kSignal]?.reason ?? new RequestAbortedError()
   if (self.abort) {
-    self.abort(self[kSignal]?.reason)
-  } else {
-    self.reason = self[kSignal]?.reason ?? new RequestAbortedError()
+    self.abort(self.reason)
   }
   removeSignal(self)
 }
@@ -29116,7 +29118,7 @@ function addSignal (self, signal) {
   }
 
   if (signal.aborted) {
-    abort(self)
+    self.reason = signal.reason ?? new RequestAbortedError()
     return
   }
 
@@ -29143,24 +29145,72 @@ function removeSignal (self) {
   self[kListener] = null
 }
 
+// Dispatchers call the kQueuedAbort hook while a request waits for a
+// connection, with a function that takes it out of their queue. Until the
+// request starts, the handler's abort calls that function.
+//
+// A retry or a redirect dispatches the same handler again after an earlier
+// attempt started. The handler's abort then also calls the controller of that
+// attempt: it does nothing once the attempt is over, and still reaches a
+// response that a retry resumes.
+function queuedAbortHook (handler) {
+  // The abort set by onRequestStart, and the one this hook installed last.
+  let started = null
+  let installed = null
+  return (cancel) => {
+    if (handler.reason) {
+      cancel(handler.reason)
+      return
+    }
+
+    if (handler.abort !== installed) {
+      started = handler.abort
+    }
+
+    if (started === null) {
+      installed = cancel
+    } else {
+      const abortStarted = started
+      installed = (reason) => {
+        abortStarted(reason)
+        cancel(reason)
+      }
+    }
+    handler.abort = installed
+  }
+}
+
+// Dispatches a request whose options carry a signal. Requests without a signal
+// are dispatched directly and never reach this function.
+function dispatchWithSignal (dispatcher, opts, handler) {
+  if (handler.reason) {
+    // Already aborted: fail without dispatching, so no connection is opened.
+    handler.onResponseError(null, handler.reason)
+    return
+  }
+
+  dispatcher.dispatch({ ...opts, [kQueuedAbort]: queuedAbortHook(handler) }, handler)
+}
+
 module.exports = {
   addSignal,
-  removeSignal
+  removeSignal,
+  dispatchWithSignal
 }
 
 
 /***/ }),
 
-/***/ 8982:
+/***/ 3534:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
 const assert = __nccwpck_require__(4589)
 const { AsyncResource } = __nccwpck_require__(6698)
-const { InvalidArgumentError, SocketError } = __nccwpck_require__(8953)
-const util = __nccwpck_require__(8085)
-const { addSignal, removeSignal } = __nccwpck_require__(6760)
+const { InvalidArgumentError, SocketError } = __nccwpck_require__(9377)
+const util = __nccwpck_require__(2698)
+const { addSignal, removeSignal, dispatchWithSignal } = __nccwpck_require__(6800)
 
 class ConnectHandler extends AsyncResource {
   constructor (opts, callback) {
@@ -29255,7 +29305,11 @@ function connect (opts, callback) {
   try {
     const connectHandler = new ConnectHandler(opts, callback)
     const connectOptions = { ...opts, method: 'CONNECT' }
-    this.dispatch(connectOptions, connectHandler)
+    if (opts.signal == null) {
+      this.dispatch(connectOptions, connectHandler)
+    } else {
+      dispatchWithSignal(this, connectOptions, connectHandler)
+    }
   } catch (err) {
     if (typeof callback !== 'function') {
       throw err
@@ -29270,7 +29324,7 @@ module.exports = connect
 
 /***/ }),
 
-/***/ 8492:
+/***/ 1716:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
@@ -29286,10 +29340,10 @@ const {
   InvalidArgumentError,
   InvalidReturnValueError,
   RequestAbortedError
-} = __nccwpck_require__(8953)
-const util = __nccwpck_require__(8085)
-const { kBodyUsed } = __nccwpck_require__(1737)
-const { addSignal, removeSignal } = __nccwpck_require__(6760)
+} = __nccwpck_require__(9377)
+const util = __nccwpck_require__(2698)
+const { kBodyUsed } = __nccwpck_require__(4177)
+const { addSignal, removeSignal, dispatchWithSignal } = __nccwpck_require__(6800)
 
 function noop () {}
 
@@ -29401,7 +29455,7 @@ class PipelineHandler extends AsyncResource {
           err = new RequestAbortedError()
         }
 
-        if (abort && err) {
+        if (abort && (err || !res?.readableEnded)) {
           abort()
         }
 
@@ -29530,7 +29584,12 @@ class PipelineHandler extends AsyncResource {
 function pipeline (opts, handler) {
   try {
     const pipelineHandler = new PipelineHandler(opts, handler)
-    this.dispatch({ ...opts, body: pipelineHandler.req }, pipelineHandler)
+    const pipelineOpts = { ...opts, body: pipelineHandler.req }
+    if (opts.signal == null) {
+      this.dispatch(pipelineOpts, pipelineHandler)
+    } else {
+      dispatchWithSignal(this, pipelineOpts, pipelineHandler)
+    }
     return pipelineHandler.ret
   } catch (err) {
     return new PassThrough().destroy(err)
@@ -29542,16 +29601,17 @@ module.exports = pipeline
 
 /***/ }),
 
-/***/ 7657:
+/***/ 3281:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
 const assert = __nccwpck_require__(4589)
 const { AsyncResource } = __nccwpck_require__(6698)
-const { Readable } = __nccwpck_require__(6609)
-const { InvalidArgumentError, RequestAbortedError } = __nccwpck_require__(8953)
-const util = __nccwpck_require__(8085)
+const { Readable } = __nccwpck_require__(6393)
+const { InvalidArgumentError, RequestAbortedError } = __nccwpck_require__(9377)
+const util = __nccwpck_require__(2698)
+const { dispatchWithSignal } = __nccwpck_require__(6800)
 
 function noop () {}
 
@@ -29584,6 +29644,11 @@ class RequestHandler extends AsyncResource {
         throw new InvalidArgumentError('invalid onInfo callback')
       }
 
+      // Reject before dispatching: onRequestStart only runs once a connection is established.
+      if (signal?.aborted) {
+        throw signal.reason ?? new RequestAbortedError()
+      }
+
       super('UNDICI_REQUEST')
     } catch (err) {
       if (util.isStream(body)) {
@@ -29607,9 +29672,7 @@ class RequestHandler extends AsyncResource {
     this.reason = null
     this.removeAbortListener = null
 
-    if (signal?.aborted) {
-      this.reason = signal.reason ?? new RequestAbortedError()
-    } else if (signal) {
+    if (signal) {
       this.removeAbortListener = util.addAbortListener(signal, () => {
         this.reason = signal.reason ?? new RequestAbortedError()
         if (this.res) {
@@ -29650,7 +29713,7 @@ class RequestHandler extends AsyncResource {
 
     if (statusCode < 200) {
       if (this.onInfo) {
-        this.onInfo({ statusCode, headers: responseHeaderData })
+        this.runInAsyncScope(this.onInfo, null, { statusCode, headers: responseHeaderData })
       }
       return
     }
@@ -29777,7 +29840,11 @@ function request (opts, callback) {
   try {
     const handler = new RequestHandler(opts, callback)
 
-    this.dispatch(opts, handler)
+    if (opts.signal == null) {
+      this.dispatch(opts, handler)
+    } else {
+      dispatchWithSignal(this, opts, handler)
+    }
   } catch (err) {
     if (typeof callback !== 'function') {
       throw err
@@ -29793,16 +29860,16 @@ module.exports.RequestHandler = RequestHandler
 
 /***/ }),
 
-/***/ 7290:
+/***/ 5538:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
 const assert = __nccwpck_require__(4589)
 const { AsyncResource } = __nccwpck_require__(6698)
-const { InvalidArgumentError, InvalidReturnValueError } = __nccwpck_require__(8953)
-const util = __nccwpck_require__(8085)
-const { addSignal, removeSignal } = __nccwpck_require__(6760)
+const { InvalidArgumentError, InvalidReturnValueError } = __nccwpck_require__(9377)
+const util = __nccwpck_require__(2698)
+const { addSignal, removeSignal, dispatchWithSignal } = __nccwpck_require__(6800)
 
 function noop () {}
 
@@ -30055,7 +30122,11 @@ function stream (opts, factory, callback) {
   try {
     const handler = new StreamHandler(opts, factory, callback)
 
-    this.dispatch(opts, handler)
+    if (opts.signal == null) {
+      this.dispatch(opts, handler)
+    } else {
+      dispatchWithSignal(this, opts, handler)
+    }
   } catch (err) {
     if (typeof callback !== 'function') {
       throw err
@@ -30070,17 +30141,17 @@ module.exports = stream
 
 /***/ }),
 
-/***/ 9816:
+/***/ 752:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
-const { InvalidArgumentError, SocketError } = __nccwpck_require__(8953)
+const { InvalidArgumentError, SocketError } = __nccwpck_require__(9377)
 const { AsyncResource } = __nccwpck_require__(6698)
 const assert = __nccwpck_require__(4589)
-const util = __nccwpck_require__(8085)
-const { kHTTP2Stream } = __nccwpck_require__(1737)
-const { addSignal, removeSignal } = __nccwpck_require__(6760)
+const util = __nccwpck_require__(2698)
+const { kHTTP2Stream } = __nccwpck_require__(4177)
+const { addSignal, removeSignal, dispatchWithSignal } = __nccwpck_require__(6800)
 
 class UpgradeHandler extends AsyncResource {
   constructor (opts, callback) {
@@ -30183,7 +30254,11 @@ function upgrade (opts, callback) {
       method: opts.method || 'GET',
       upgrade: opts.protocol || 'Websocket'
     }
-    this.dispatch(upgradeOpts, upgradeHandler)
+    if (opts.signal == null) {
+      this.dispatch(upgradeOpts, upgradeHandler)
+    } else {
+      dispatchWithSignal(this, upgradeOpts, upgradeHandler)
+    }
   } catch (err) {
     if (typeof callback !== 'function') {
       throw err
@@ -30198,21 +30273,21 @@ module.exports = upgrade
 
 /***/ }),
 
-/***/ 3433:
+/***/ 1758:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
-module.exports.request = __nccwpck_require__(7657)
-module.exports.stream = __nccwpck_require__(7290)
-module.exports.pipeline = __nccwpck_require__(8492)
-module.exports.upgrade = __nccwpck_require__(9816)
-module.exports.connect = __nccwpck_require__(8982)
+module.exports.request = __nccwpck_require__(3281)
+module.exports.stream = __nccwpck_require__(5538)
+module.exports.pipeline = __nccwpck_require__(1716)
+module.exports.upgrade = __nccwpck_require__(752)
+module.exports.connect = __nccwpck_require__(3534)
 
 
 /***/ }),
 
-/***/ 6609:
+/***/ 6393:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
@@ -30220,8 +30295,8 @@ module.exports.connect = __nccwpck_require__(8982)
 const assert = __nccwpck_require__(4589)
 const { addAbortListener } = __nccwpck_require__(8474)
 const { Readable } = __nccwpck_require__(7075)
-const { RequestAbortedError, NotSupportedError, InvalidArgumentError, AbortError } = __nccwpck_require__(8953)
-const util = __nccwpck_require__(8085)
+const { RequestAbortedError, NotSupportedError, InvalidArgumentError, AbortError } = __nccwpck_require__(9377)
+const util = __nccwpck_require__(2698)
 
 const kConsume = Symbol('kConsume')
 const kReading = Symbol('kReading')
@@ -30834,14 +30909,14 @@ module.exports = {
 
 /***/ }),
 
-/***/ 9191:
+/***/ 2063:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
 const { Writable } = __nccwpck_require__(7075)
 const { EventEmitter } = __nccwpck_require__(8474)
-const { assertCacheKey, assertCacheValue } = __nccwpck_require__(7413)
+const { assertCacheKey, assertCacheValue } = __nccwpck_require__(9597)
 
 /**
  * @typedef {import('../../types/cache-interceptor.d.ts').default.CacheKey} CacheKey
@@ -31155,13 +31230,13 @@ module.exports = MemoryCacheStore
 
 /***/ }),
 
-/***/ 6068:
+/***/ 1292:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
 const { Writable } = __nccwpck_require__(7075)
-const { assertCacheKey, assertCacheValue } = __nccwpck_require__(7413)
+const { assertCacheKey, assertCacheValue } = __nccwpck_require__(9597)
 const { zstdCompressSync, zstdDecompressSync } = __nccwpck_require__(8522)
 
 let DatabaseSync
@@ -31755,15 +31830,15 @@ function isCompressibleContentType (contentType) {
 
 /***/ }),
 
-/***/ 4458:
+/***/ 7570:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
 const net = __nccwpck_require__(7030)
 const assert = __nccwpck_require__(4589)
-const util = __nccwpck_require__(8085)
-const { InvalidArgumentError, ConnectTimeoutError } = __nccwpck_require__(8953)
+const util = __nccwpck_require__(2698)
+const { InvalidArgumentError, ConnectTimeoutError } = __nccwpck_require__(9377)
 
 let tls // include tls conditionally since it is not always available
 
@@ -31960,7 +32035,7 @@ module.exports = buildConnector
 
 /***/ }),
 
-/***/ 6909:
+/***/ 7861:
 /***/ ((module) => {
 
 
@@ -32098,7 +32173,7 @@ module.exports = {
 
 /***/ }),
 
-/***/ 380:
+/***/ 2260:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
@@ -32332,7 +32407,7 @@ module.exports = {
 
 /***/ }),
 
-/***/ 8953:
+/***/ 9377:
 /***/ ((module) => {
 
 
@@ -32873,7 +32948,7 @@ module.exports = {
 
 /***/ }),
 
-/***/ 1829:
+/***/ 4733:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
@@ -32881,7 +32956,7 @@ module.exports = {
 const {
   InvalidArgumentError,
   NotSupportedError
-} = __nccwpck_require__(8953)
+} = __nccwpck_require__(9377)
 const assert = __nccwpck_require__(4589)
 const {
   isValidHTTPToken,
@@ -32899,9 +32974,9 @@ const {
   getServerName,
   normalizedMethodRecords,
   getProtocolFromUrlString
-} = __nccwpck_require__(8085)
-const { channels } = __nccwpck_require__(380)
-const { headerNameLowerCasedRecord } = __nccwpck_require__(6909)
+} = __nccwpck_require__(2698)
+const { channels } = __nccwpck_require__(2260)
+const { headerNameLowerCasedRecord } = __nccwpck_require__(7861)
 
 // Verifies that a given path is valid does not contain control chars \x00 to \x20
 const invalidPathRegex = /[^\u0021-\u00ff]/
@@ -32924,6 +32999,8 @@ function isValidContentLengthHeaderValue (val) {
 const kHandler = Symbol('handler')
 const kController = Symbol('controller')
 const kResume = Symbol('resume')
+
+function noop () {}
 
 class RequestController {
   #paused = false
@@ -33341,10 +33418,24 @@ class Request {
     }
   }
 
+  // Fails a request that was aborted before it reached a connection. The
+  // handler gets an aborted controller, so wrappers such as RetryHandler can
+  // tell a caller abort apart from a retryable connection failure.
+  onQueuedAbort (reason) {
+    this[kController] = createAbortedController(reason)
+    return this.onResponseError(reason)
+  }
+
   addHeader (key, value) {
     processHeader(this, key, value)
     return this
   }
+}
+
+function createAbortedController (reason) {
+  const controller = new RequestController(noop)
+  controller.abort(reason)
+  return controller
 }
 
 function processHeader (request, key, val) {
@@ -33451,27 +33542,28 @@ let isFormData
 
 function isUndiciFormData (body) {
   if (isFormData === undefined) {
-    __nccwpck_require__(6512)
-    isFormData = (__nccwpck_require__(7481).webidl).is.FormData
+    __nccwpck_require__(8280)
+    isFormData = (__nccwpck_require__(769).webidl).is.FormData
   }
   return isFormData(body)
 }
 
 module.exports = Request
+module.exports.createAbortedController = createAbortedController
 
 
 /***/ }),
 
-/***/ 6284:
+/***/ 9764:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
 const { EventEmitter } = __nccwpck_require__(8474)
 const { Buffer } = __nccwpck_require__(4573)
-const { InvalidArgumentError, Socks5ProxyError } = __nccwpck_require__(8953)
+const { InvalidArgumentError, Socks5ProxyError } = __nccwpck_require__(9377)
 const { debuglog } = __nccwpck_require__(7975)
-const { parseAddress } = __nccwpck_require__(6222)
+const { parseAddress } = __nccwpck_require__(8134)
 
 const debug = debuglog('undici:socks5')
 const EMPTY_BUFFER = Buffer.alloc(0)
@@ -33891,14 +33983,14 @@ module.exports = {
 
 /***/ }),
 
-/***/ 6222:
+/***/ 8134:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
 const { Buffer } = __nccwpck_require__(4573)
 const net = __nccwpck_require__(7030)
-const { InvalidArgumentError } = __nccwpck_require__(8953)
+const { InvalidArgumentError } = __nccwpck_require__(9377)
 
 /**
  * Parse an address and determine its type
@@ -34110,7 +34202,7 @@ module.exports = {
 
 /***/ }),
 
-/***/ 1737:
+/***/ 4177:
 /***/ ((module) => {
 
 
@@ -34175,6 +34267,7 @@ module.exports = {
   kMaxResponseSize: Symbol('max response size'),
   kHTTP2Session: Symbol('http2Session'),
   kHTTP2Options: Symbol('http2 options'),
+  kQueuedAbort: Symbol('queued abort'),
   kHTTP2SessionState: Symbol('http2Session state'),
   kRetryHandlerDefaultRetry: Symbol('retry agent default retry'),
   kConstruct: Symbol('constructable'),
@@ -34192,13 +34285,14 @@ module.exports = {
   kNoProxyAgent: Symbol('no proxy agent'),
   kHttpProxyAgent: Symbol('http proxy agent'),
   kHttpsProxyAgent: Symbol('https proxy agent'),
-  kSocks5ProxyAgent: Symbol('socks5 proxy agent')
+  kSocks5ProxyAgent: Symbol('socks5 proxy agent'),
+  kInterceptorKind: Symbol('interceptor kind')
 }
 
 
 /***/ }),
 
-/***/ 3798:
+/***/ 4190:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
@@ -34206,7 +34300,7 @@ module.exports = {
 const {
   wellknownHeaderNames,
   headerNameLowerCasedRecord
-} = __nccwpck_require__(6909)
+} = __nccwpck_require__(7861)
 
 class TstNode {
   /** @type {any} */
@@ -34365,22 +34459,22 @@ module.exports = {
 
 /***/ }),
 
-/***/ 8085:
+/***/ 2698:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
 const assert = __nccwpck_require__(4589)
-const { kDestroyed, kBodyUsed, kListeners, kBody } = __nccwpck_require__(1737)
+const { kDestroyed, kBodyUsed, kListeners, kBody } = __nccwpck_require__(4177)
 const { IncomingMessage } = __nccwpck_require__(7067)
 const stream = __nccwpck_require__(7075)
 const net = __nccwpck_require__(7030)
 const { stringify } = __nccwpck_require__(1792)
 const { EventEmitter: EE, addAbortListener: addAbortListenerNative } = __nccwpck_require__(8474)
-const timers = __nccwpck_require__(2225)
-const { InvalidArgumentError, ConnectTimeoutError } = __nccwpck_require__(8953)
-const { headerNameLowerCasedRecord } = __nccwpck_require__(6909)
-const { tree } = __nccwpck_require__(3798)
+const timers = __nccwpck_require__(3593)
+const { InvalidArgumentError, ConnectTimeoutError } = __nccwpck_require__(9377)
+const { headerNameLowerCasedRecord } = __nccwpck_require__(7861)
+const { tree } = __nccwpck_require__(4190)
 
 class BodyAsyncIterable {
   constructor (body) {
@@ -35407,17 +35501,17 @@ module.exports = {
 
 /***/ }),
 
-/***/ 2187:
+/***/ 8595:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
-const { InvalidArgumentError, MaxOriginsReachedError } = __nccwpck_require__(8953)
-const { kBusy, kClients, kConnected, kRunning, kPending, kClose, kDestroy, kDispatch, kUrl } = __nccwpck_require__(1737)
-const DispatcherBase = __nccwpck_require__(9515)
-const Pool = __nccwpck_require__(7638)
-const Client = __nccwpck_require__(6935)
-const util = __nccwpck_require__(8085)
+const { InvalidArgumentError, MaxOriginsReachedError } = __nccwpck_require__(9377)
+const { kBusy, kClients, kConnected, kRunning, kPending, kClose, kDestroy, kDispatch, kUrl } = __nccwpck_require__(4177)
+const DispatcherBase = __nccwpck_require__(1523)
+const Pool = __nccwpck_require__(8670)
+const Client = __nccwpck_require__(2863)
+const util = __nccwpck_require__(2698)
 
 const kOnConnect = Symbol('onConnect')
 const kOnDisconnect = Symbol('onDisconnect')
@@ -35508,7 +35602,7 @@ class Agent extends DispatcherBase {
         ? { ...this[kOptions], allowH2: false }
         : this[kOptions])
 
-      const closeClientIfUnused = () => {
+      const closeClientIfUnused = (deferred = false) => {
         if (this[kClients].get(key) !== dispatcher) {
           return
         }
@@ -35518,7 +35612,16 @@ class Agent extends DispatcherBase {
         // no connected clients and is not busy, but it still has pending work.
         // Closing it here lets the replacement Client finish those requests
         // and then destroys that new connection with ClientDestroyedError.
-        if (dispatcher[kConnected] > 0 || dispatcher[kBusy] || dispatcher[kPending] > 0) {
+        if (dispatcher[kConnected] > 0 || dispatcher[kBusy]) {
+          return
+        }
+
+        if (dispatcher[kPending] > 0) {
+          if (!deferred) {
+            queueMicrotask(() => {
+              closeClientIfUnused(true)
+            })
+          }
           return
         }
 
@@ -35595,7 +35698,7 @@ module.exports = Agent
 
 /***/ }),
 
-/***/ 3871:
+/***/ 8583:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
@@ -35603,7 +35706,7 @@ module.exports = Agent
 const {
   BalancedPoolMissingUpstreamError,
   InvalidArgumentError
-} = __nccwpck_require__(8953)
+} = __nccwpck_require__(9377)
 const {
   PoolBase,
   kClients,
@@ -35611,10 +35714,10 @@ const {
   kAddClient,
   kRemoveClient,
   kGetDispatcher
-} = __nccwpck_require__(1222)
-const Pool = __nccwpck_require__(7638)
-const { kOriginless, kUrl } = __nccwpck_require__(1737)
-const util = __nccwpck_require__(8085)
+} = __nccwpck_require__(2990)
+const Pool = __nccwpck_require__(8670)
+const { kOriginless, kUrl } = __nccwpck_require__(4177)
+const util = __nccwpck_require__(2698)
 const kFactory = Symbol('factory')
 
 const kOptions = Symbol('options')
@@ -35819,7 +35922,7 @@ module.exports = BalancedPool
 
 /***/ }),
 
-/***/ 3971:
+/***/ 8411:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
@@ -35827,9 +35930,9 @@ module.exports = BalancedPool
 /* global WebAssembly */
 
 const assert = __nccwpck_require__(4589)
-const util = __nccwpck_require__(8085)
-const { channels } = __nccwpck_require__(380)
-const timers = __nccwpck_require__(2225)
+const util = __nccwpck_require__(2698)
+const { channels } = __nccwpck_require__(2260)
+const timers = __nccwpck_require__(3593)
 const {
   RequestContentLengthMismatchError,
   ResponseContentLengthMismatchError,
@@ -35843,7 +35946,7 @@ const {
   HTTPParserError,
   WebAssemblyNotSupportedError,
   ResponseExceededMaxSizeError
-} = __nccwpck_require__(8953)
+} = __nccwpck_require__(9377)
 const {
   kUrl,
   kReset,
@@ -35878,12 +35981,12 @@ const {
   kHTTPContext,
   kClosed,
   kUseMilo
-} = __nccwpck_require__(1737)
+} = __nccwpck_require__(4177)
 
-const constants = __nccwpck_require__(9482)
+const constants = __nccwpck_require__(6866)
 // Node.js core bundles only llhttp; experimental Milo remains available in npm builds.
 const { H1Parser, getMiloEnabled } = typeof esbuildDetection === 'undefined'
-  ? __nccwpck_require__(2907)
+  ? __nccwpck_require__(1699)
   : {}
 const EMPTY_BUF = Buffer.alloc(0)
 const FastBuffer = Buffer[Symbol.species]
@@ -35891,6 +35994,7 @@ const removeAllListeners = util.removeAllListeners
 const kIdleSocketValidation = Symbol('kIdleSocketValidation')
 const kIdleSocketValidationTimeout = Symbol('kIdleSocketValidationTimeout')
 const kSocketUsed = Symbol('kSocketUsed')
+const kIdleSince = Symbol('kIdleSince')
 const kTypeOfService = Symbol('kTypeOfService')
 
 let extractBody
@@ -35901,7 +36005,7 @@ function lazyllhttp () {
     throw new WebAssemblyNotSupportedError()
   }
 
-  const llhttpWasmData = process.env.JEST_WORKER_ID ? __nccwpck_require__(6304) : undefined
+  const llhttpWasmData = process.env.JEST_WORKER_ID ? __nccwpck_require__(776) : undefined
 
   let mod
 
@@ -35924,7 +36028,7 @@ function lazyllhttp () {
 
   if (useWasmSIMD) {
     try {
-      mod = new WebAssembly.Module(__nccwpck_require__(7240))
+      mod = new WebAssembly.Module(__nccwpck_require__(7984))
     } catch {}
   }
 
@@ -35933,7 +36037,7 @@ function lazyllhttp () {
     // being enabled, but the occurring of this other error
     // * https://github.com/emscripten-core/emscripten/issues/11495
     // got me to remove that check to avoid breaking Node 12.
-    mod = new WebAssembly.Module(llhttpWasmData || __nccwpck_require__(6304))
+    mod = new WebAssembly.Module(llhttpWasmData || __nccwpck_require__(776))
   }
 
   return new WebAssembly.Instance(mod, {
@@ -36932,6 +37036,19 @@ function scheduleIdleSocketValidation (client, socket) {
 }
 
 /**
+ * kIdleSince is recorded when the keep-alive timer is armed, so this never
+ * expires a socket before that timer is due.
+ * @param {import('net').Socket} socket
+ * @returns {boolean}
+ */
+function isIdleSocketExpired (socket) {
+  const parser = socket[kParser]
+  return parser.timeoutType === TIMEOUT_KEEP_ALIVE &&
+    parser.timeoutValue > 0 &&
+    performance.now() - socket[kIdleSince] >= parser.timeoutValue
+}
+
+/**
  * @param {import('./client.js')} client
  */
 function resumeH1 (client) {
@@ -36946,6 +37063,15 @@ function resumeH1 (client) {
     } else if (socket[kNoRef] && socket.ref) {
       socket.ref()
       socket[kNoRef] = false
+    }
+
+    // The keep-alive timer cannot fire while the event loop is blocked, and a
+    // request dispatched from the poll phase passes the idle socket validation
+    // below before that timer or a FIN received during the block is processed.
+    // Check the clock so that an expired socket is not reused.
+    if (client[kRunning] === 0 && client[kPending] > 0 && isIdleSocketExpired(socket)) {
+      util.destroy(socket, new InformationalError('socket idle timeout'))
+      return
     }
 
     if (client[kRunning] === 0 && client[kPending] > 0 && socket[kSocketUsed]) {
@@ -36976,6 +37102,7 @@ function resumeH1 (client) {
 
     if (client[kSize] === 0) {
       if (socket[kParser].timeoutType !== TIMEOUT_KEEP_ALIVE) {
+        socket[kIdleSince] = performance.now()
         socket[kParser].setTimeout(client[kKeepAliveTimeoutValue], TIMEOUT_KEEP_ALIVE)
       }
     } else if (client[kRunning] > 0 && socket[kParser].statusCode < 200) {
@@ -37048,7 +37175,7 @@ function writeH1 (client, request) {
 
   if (util.isFormDataLike(body)) {
     if (!extractBody) {
-      extractBody = (__nccwpck_require__(7453).extractBody)
+      extractBody = (__nccwpck_require__(786).extractBody)
     }
 
     const [bodyStream, contentType] = extractBody(body)
@@ -37672,14 +37799,14 @@ module.exports = connectH1
 
 /***/ }),
 
-/***/ 502:
+/***/ 4926:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
 const assert = __nccwpck_require__(4589)
 const { pipeline } = __nccwpck_require__(7075)
-const util = __nccwpck_require__(8085)
+const util = __nccwpck_require__(2698)
 const {
   RequestContentLengthMismatchError,
   ResponseContentLengthMismatchError,
@@ -37690,7 +37817,7 @@ const {
   HeadersTimeoutError,
   BodyTimeoutError,
   ResponseExceededMaxSizeError
-} = __nccwpck_require__(8953)
+} = __nccwpck_require__(9377)
 const {
   kUrl,
   kReset,
@@ -37720,8 +37847,8 @@ const {
   kHTTP2SessionState,
   kHTTP2Options,
   kMaxResponseSize
-} = __nccwpck_require__(1737)
-const { channels } = __nccwpck_require__(380)
+} = __nccwpck_require__(4177)
+const { channels } = __nccwpck_require__(2260)
 
 const kOpenStreams = Symbol('open streams')
 const kRequestStream = Symbol('request stream')
@@ -37768,6 +37895,7 @@ const {
     HTTP2_HEADER_STATUS,
     HTTP2_HEADER_PROTOCOL,
     NGHTTP2_NO_ERROR,
+    NGHTTP2_PROTOCOL_ERROR,
     NGHTTP2_REFUSED_STREAM
   }
 } = http2
@@ -37977,7 +38105,9 @@ function connectH2 (client, socket) {
     // refH2Session/unrefH2Session.
     refed: true,
     ping: {
-      interval: client[kHTTP2Options].pingInterval === 0 ? null : setInterval(onHttp2SendPing, client[kHTTP2Options].pingInterval, session).unref()
+      interval: client[kHTTP2Options].pingInterval === 0 ? null : setInterval(onHttp2SendPing, client[kHTTP2Options].pingInterval, session).unref(),
+      // Set while a periodic PING waits for its ack.
+      pending: false
     }
   }
   session[kReceivedGoAway] = false
@@ -38242,6 +38372,10 @@ function onHttp2ProbeTimeout (session) {
     return
   }
 
+  resetUnresponsiveHttp2Session(session)
+}
+
+function resetUnresponsiveHttp2Session (session) {
   const err = new SocketError('HTTP/2: connection unresponsive', util.getSocketInfo(session[kSocket]))
   session[kError] = err
   resetHttp2Session(session, err)
@@ -38335,16 +38469,27 @@ function onHttp2SendPing (session) {
     return
   }
 
-  // If no ping sent, do nothing
+  // An unacked PING never calls back, so a connection that silently died
+  // (dropped by a NAT or load balancer, a hung peer) would be kept forever when
+  // no stream times out on it, e.g. when every request is aborted first.
+  if (state.ping.pending) {
+    resetUnresponsiveHttp2Session(session)
+    return
+  }
+
+  state.ping.pending = true
   session.ping(onPing.bind(session))
 
   function onPing (err, duration) {
+    state.ping.pending = false
+
     const client = this[kClient]
     const socket = this[kSocket]
 
     if (err != null) {
       const error = new InformationalError(`HTTP/2: "PING" errored - type ${err.message}`)
-      socket[kError] = error
+      // Keep the reason the session was torn down if that is what cancelled the PING.
+      socket[kError] ??= error
       client[kOnError](error)
     } else {
       client.emit('ping', duration)
@@ -38966,7 +39111,7 @@ function writeH2 (client, request) {
   let contentLength = util.bodyLength(body)
 
   if (util.isFormDataLike(body)) {
-    extractBody ??= (__nccwpck_require__(7453).extractBody)
+    extractBody ??= (__nccwpck_require__(786).extractBody)
 
     const [bodyStream, contentType] = extractBody(body)
     headers['content-type'] = contentType
@@ -39361,11 +39506,16 @@ function onError (err) {
   // noop error sink so that re-delivery cannot go unhandled.
   stream.on('error', noop)
 
-  // Node's HTTP/2 implementation can turn an incomplete Content-Length body
-  // into a protocol stream error instead of emitting 'end'. Prefer the
-  // content-length mismatch error when the received byte count proves it.
-  if (state.responseContentLength != null && state.bytesRead !== state.responseContentLength) {
-    err = new ResponseContentLengthMismatchError()
+  // Node may report Content-Length violations as protocol errors.
+  if (
+    (err.code === 'ERR_HTTP2_ERROR' ||
+      (err.code === 'ERR_HTTP2_STREAM_ERROR' && stream.rstCode === NGHTTP2_PROTOCOL_ERROR)) &&
+    state.responseContentLength != null &&
+    state.bytesRead !== state.responseContentLength
+  ) {
+    const mismatch = new ResponseContentLengthMismatchError()
+    mismatch.cause = err
+    err = mismatch
   }
 
   if (typeof stream.rstCode === 'number' && stream.rstCode !== NGHTTP2_NO_ERROR) {
@@ -39668,7 +39818,7 @@ module.exports = connectH2
 
 /***/ }),
 
-/***/ 6935:
+/***/ 2863:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
@@ -39676,17 +39826,17 @@ module.exports = connectH2
 const assert = __nccwpck_require__(4589)
 const net = __nccwpck_require__(7030)
 const http = __nccwpck_require__(7067)
-const util = __nccwpck_require__(8085)
-const { ClientStats } = __nccwpck_require__(1304)
-const { channels } = __nccwpck_require__(380)
-const Request = __nccwpck_require__(1829)
-const DispatcherBase = __nccwpck_require__(9515)
+const util = __nccwpck_require__(2698)
+const { ClientStats } = __nccwpck_require__(240)
+const { channels } = __nccwpck_require__(2260)
+const Request = __nccwpck_require__(4733)
+const DispatcherBase = __nccwpck_require__(1523)
 const {
   InvalidArgumentError,
   InformationalError,
   ClientDestroyedError
-} = __nccwpck_require__(8953)
-const buildConnector = __nccwpck_require__(4458)
+} = __nccwpck_require__(9377)
+const buildConnector = __nccwpck_require__(7570)
 const {
   kUrl,
   kServerName,
@@ -39728,12 +39878,14 @@ const {
   kHostAuthority,
   kResume,
   kHTTP2Options,
-  kUseMilo
-} = __nccwpck_require__(1737)
-const connectH1 = __nccwpck_require__(3971)
-const connectH2 = __nccwpck_require__(502)
+  kUseMilo,
+  kQueuedAbort
+} = __nccwpck_require__(4177)
+const connectH1 = __nccwpck_require__(8411)
+const connectH2 = __nccwpck_require__(4926)
 
 const kClosedResolve = Symbol('kClosedResolve')
+const kCancelConnect = Symbol('kCancelConnect')
 
 const getDefaultNodeMaxHeaderSize = http &&
   http.maxHeaderSize &&
@@ -39995,6 +40147,7 @@ class Client extends DispatcherBase {
     this[kClosedResolve] = null
     this[kMaxResponseSize] = maxResponseSize > -1 ? maxResponseSize : -1
     this[kHTTPContext] = null
+    this[kCancelConnect] = null
     // h2
     this[kHTTP2Options] = {
       pingInterval: h2Options?.pingInterval ?? pingInterval ?? 60e3,
@@ -40075,6 +40228,8 @@ class Client extends DispatcherBase {
 
   [kConnect] (cb) {
     connect(this)
+    // Asked for explicitly: keep it even if no request waits for it.
+    this[kCancelConnect] = null
     this.once('connect', cb)
   }
 
@@ -40090,6 +40245,15 @@ class Client extends DispatcherBase {
       queueMicrotask(() => resume(this))
     } else {
       this[kResume](true)
+    }
+
+    if (request.abort === null && !request.aborted) {
+      // The request is still waiting for a connection: if its handler listens
+      // to a signal, give it a way to take the request out of the queue.
+      const onQueued = opts[kQueuedAbort]
+      if (onQueued !== undefined) {
+        onQueued((reason) => abortPendingRequest(this, request, reason))
+      }
     }
 
     if (this[kResuming] && this[kNeedDrain] !== 2 && this[kBusy]) {
@@ -40142,6 +40306,56 @@ class Client extends DispatcherBase {
   }
 }
 
+function failQueuedRequest (client, request, reason) {
+  try {
+    request.onQueuedAbort(reason)
+    assert(request.aborted)
+  } catch (err) {
+    client.emit('error', err)
+  }
+}
+
+function abortPendingRequest (client, request, reason) {
+  // The request already settled, or it started and its handler owns the abort.
+  if (request.aborted || request.abort !== null) {
+    return
+  }
+
+  const queue = client[kQueue]
+  const idx = queue.indexOf(request, client[kPendingIdx])
+  if (idx === -1) {
+    return
+  }
+
+  // _resume() may be handing this request to the connection right now, before
+  // onRequestStart runs. Leave it there: the handler aborts it once it starts.
+  if (idx === client[kPendingIdx] && client[kResuming] === 2) {
+    return
+  }
+
+  queue.splice(idx, 1)
+  failQueuedRequest(client, request, reason)
+
+  // The client may no longer be busy: emit 'drain' so a Pool can use it again.
+  client[kResume](true)
+
+  if (client[kCancelConnect] !== null && client[kSize] === 0) {
+    // The drain is emitted in a microtask: check once a Pool had the chance to
+    // hand this client the requests it queued.
+    queueMicrotask(() => cancelUnusedConnect(client))
+  }
+}
+
+// A connection attempt that no request waits for only holds a connection slot,
+// until it connects or times out. Destroy it, so the next request starts a new
+// one instead of waiting for it.
+function cancelUnusedConnect (client) {
+  const cancel = client[kCancelConnect]
+  if (cancel !== null && client[kSize] === 0) {
+    cancel(new InformationalError('no request waits for this connection'))
+  }
+}
+
 function onError (client, err) {
   if (
     client[kRunning] === 0 &&
@@ -40188,6 +40402,38 @@ function connect (client) {
 
   client[kConnecting] = true
 
+  // The name this attempt verifies the server's certificate for. While it
+  // connects, its requests can be aborted and _resume() can switch
+  // client[kServerName] to the name of the next queued request.
+  const servername = client[kServerName]
+
+  let calledBack = false
+  let cancelled = false
+
+  // Ends this attempt without a 'connectionError': no request failed, and a
+  // Pool would retire this client.
+  const abandon = (socket, err) => {
+    client[kConnecting] = false
+
+    if (channels.connectError.hasSubscribers) {
+      channels.connectError.publish({
+        connectParams: {
+          host,
+          hostname,
+          protocol,
+          port,
+          version: client[kHTTPContext]?.version,
+          servername,
+          localAddress: client[kLocalAddress]
+        },
+        connector: client[kConnector],
+        error: err
+      })
+    }
+
+    util.destroy(socket.on('error', noop), err)
+  }
+
   if (channels.beforeConnect.hasSubscribers) {
     channels.beforeConnect.publish({
       connectParams: {
@@ -40196,7 +40442,7 @@ function connect (client) {
         protocol,
         port,
         version: client[kHTTPContext]?.version,
-        servername: client[kServerName],
+        servername,
         localAddress: client[kLocalAddress]
       },
       connector: client[kConnector]
@@ -40204,16 +40450,27 @@ function connect (client) {
   }
 
   try {
-    client[kConnector]({
+    const connecting = client[kConnector]({
       host,
       hostname,
       protocol,
       port,
-      servername: client[kServerName],
+      servername,
       localAddress: client[kLocalAddress]
     }, (err, socket) => {
+      calledBack = true
+
+      if (cancelled) {
+        if (socket) {
+          util.destroy(socket.on('error', noop))
+        }
+        return
+      }
+
+      client[kCancelConnect] = null
+
       if (err) {
-        handleConnectError(client, err, { host, hostname, protocol, port })
+        handleConnectError(client, err, { host, hostname, protocol, port, servername })
         client[kResume]()
         return
       }
@@ -40226,13 +40483,21 @@ function connect (client) {
 
       assert(socket)
 
+      if (client[kServerName] !== servername) {
+        // The server proved its identity for another name than the one the
+        // queued requests are for: never send them on this connection.
+        abandon(socket, new InformationalError('servername changed'))
+        client[kResume]()
+        return
+      }
+
       try {
         client[kHTTPContext] = socket.alpnProtocol === 'h2'
           ? connectH2(client, socket)
           : connectH1(client, socket)
       } catch (err) {
         socket.destroy().on('error', noop)
-        handleConnectError(client, err, { host, hostname, protocol, port })
+        handleConnectError(client, err, { host, hostname, protocol, port, servername })
         client[kResume]()
         return
       }
@@ -40252,7 +40517,7 @@ function connect (client) {
             protocol,
             port,
             version: client[kHTTPContext]?.version,
-            servername: client[kServerName],
+            servername,
             localAddress: client[kLocalAddress]
           },
           connector: client[kConnector],
@@ -40263,13 +40528,23 @@ function connect (client) {
       client.emit('connect', client[kUrl], [client])
       client[kResume]()
     })
+
+    // The attempt can only be cancelled through the socket the connector
+    // returns. The built-in connector returns it; custom connectors may not.
+    if (!calledBack && util.isStream(connecting)) {
+      client[kCancelConnect] = (err) => {
+        cancelled = true
+        client[kCancelConnect] = null
+        abandon(connecting, err)
+      }
+    }
   } catch (err) {
-    handleConnectError(client, err, { host, hostname, protocol, port })
+    handleConnectError(client, err, { host, hostname, protocol, port, servername })
     client[kResume]()
   }
 }
 
-function handleConnectError (client, err, { host, hostname, protocol, port }) {
+function handleConnectError (client, err, { host, hostname, protocol, port, servername }) {
   if (client.destroyed) {
     return
   }
@@ -40284,7 +40559,7 @@ function handleConnectError (client, err, { host, hostname, protocol, port }) {
         protocol,
         port,
         version: client[kHTTPContext]?.version,
-        servername: client[kServerName],
+        servername,
         localAddress: client[kLocalAddress]
       },
       connector: client[kConnector],
@@ -40300,7 +40575,8 @@ function handleConnectError (client, err, { host, hostname, protocol, port }) {
       util.errorRequest(client, running[i], err)
     }
 
-    while (client[kPending] > 0 && client[kQueue][client[kPendingIdx]].servername === client[kServerName]) {
+    // Only the requests for the name the certificate failed for.
+    while (client[kPending] > 0 && client[kQueue][client[kPendingIdx]].servername === servername) {
       const request = client[kQueue].splice(client[kPendingIdx], 1)[0]
       util.errorRequest(client, request, err)
     }
@@ -40391,6 +40667,9 @@ function _resume (client, sync) {
         client[kHTTPContext] = null
         resume(client)
       })
+      // A pending attempt verifies the server for the previous name, and its
+      // connection is discarded once it connects: do not wait for it.
+      client[kCancelConnect]?.(new InformationalError('servername changed'))
     }
 
     if (client[kConnecting]) {
@@ -40424,20 +40703,20 @@ module.exports = Client
 
 /***/ }),
 
-/***/ 9515:
+/***/ 1523:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
 const buffer = __nccwpck_require__(4573)
-const Dispatcher = __nccwpck_require__(273)
+const Dispatcher = __nccwpck_require__(7849)
 const {
   ClientDestroyedError,
   ClientClosedError,
   InvalidArgumentError
-} = __nccwpck_require__(8953)
-const { kDestroy, kClose, kClosed, kDestroyed, kDispatch } = __nccwpck_require__(1737)
-const { defaultWebSocketMaxFragments, defaultWebSocketMaxPayloadSize } = __nccwpck_require__(6909)
+} = __nccwpck_require__(9377)
+const { kDestroy, kClose, kClosed, kDestroyed, kDispatch } = __nccwpck_require__(4177)
+const { defaultWebSocketMaxFragments, defaultWebSocketMaxPayloadSize } = __nccwpck_require__(7861)
 
 const kOnDestroyed = Symbol('onDestroyed')
 const kOnClosed = Symbol('onClosed')
@@ -40619,7 +40898,12 @@ class DispatcherBase extends Dispatcher {
 
       handler.onResponseError(null, err)
 
-      return false
+      // The request failed synchronously: no work was queued on this
+      // dispatcher, no capacity was consumed and no 'drain' event will
+      // ever follow. Returning false would make callers (e.g. Pool)
+      // mark this dispatcher as busy waiting for a drain that never
+      // comes, permanently taking it out of rotation.
+      return true
     }
   }
 }
@@ -40629,12 +40913,13 @@ module.exports = DispatcherBase
 
 /***/ }),
 
-/***/ 273:
+/***/ 7849:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 const EventEmitter = __nccwpck_require__(8474)
-const { kOriginless, kUrl } = __nccwpck_require__(1737)
+const { InvalidArgumentError } = __nccwpck_require__(9377)
+const { kOriginless, kUrl, kInterceptorKind } = __nccwpck_require__(4177)
 
 class Dispatcher extends EventEmitter {
   dispatch () {
@@ -40658,6 +40943,8 @@ class Dispatcher extends EventEmitter {
       : this[kUrl]?.origin
     let dispatch = this.dispatch.bind(this)
 
+    const orderSensitiveKinds = []
+
     for (const interceptor of interceptors) {
       if (interceptor == null) {
         continue
@@ -40667,11 +40954,29 @@ class Dispatcher extends EventEmitter {
         throw new TypeError(`invalid interceptor, expected function received ${typeof interceptor}`)
       }
 
+      if (interceptor[kInterceptorKind] != null) {
+        orderSensitiveKinds.push(interceptor[kInterceptorKind])
+      }
+
       dispatch = interceptor(dispatch, interceptorOrigin)
 
       if (dispatch == null || typeof dispatch !== 'function' || dispatch.length !== 2) {
         throw new TypeError('invalid interceptor')
       }
+    }
+
+    // Several shipped interceptors are order-sensitive: they cooperate through
+    // the redirect history threaded on the request context, and the cache
+    // handler only receives it when the redirect interceptor is composed before
+    // the cache interceptor. Composing `cache` before `redirect` silently
+    // disables the cache's redirect-origin guards (cross-origin cache
+    // poisoning, credential-bearing redirect replay), so fail fast instead of
+    // storing an attacker-controlled or cross-principal response under a key
+    // the application trusts.
+    const cacheIndex = orderSensitiveKinds.indexOf('cache')
+    const redirectIndex = orderSensitiveKinds.indexOf('redirect')
+    if (cacheIndex !== -1 && redirectIndex !== -1 && cacheIndex < redirectIndex) {
+      throw new InvalidArgumentError('the cache interceptor must be composed after the redirect interceptor; composing the cache before the redirect disables the cache\'s cross-origin and credential redirect guards (GHSA-75VM-9G8F-99J4, GHSA-MQG3-3V4R-CM32, GHSA-4W7W-5XRC-9H26, GHSA-7XG3-FPHP-28HG)')
     }
 
     const originalDispatch = dispatch
@@ -40694,15 +40999,15 @@ module.exports = Dispatcher
 
 /***/ }),
 
-/***/ 6568:
+/***/ 7344:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
-const Dispatcher = __nccwpck_require__(273)
-const { InvalidArgumentError } = __nccwpck_require__(8953)
-const { toRawHeaders } = __nccwpck_require__(8085)
-const { kOriginless, kUrl } = __nccwpck_require__(1737)
+const Dispatcher = __nccwpck_require__(7849)
+const { InvalidArgumentError } = __nccwpck_require__(9377)
+const { toRawHeaders } = __nccwpck_require__(2698)
+const { kOriginless, kUrl } = __nccwpck_require__(4177)
 
 class LegacyHandlerWrapper {
   #handler
@@ -40828,15 +41133,15 @@ module.exports = Dispatcher1Wrapper
 
 /***/ }),
 
-/***/ 8259:
+/***/ 4299:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
-const DispatcherBase = __nccwpck_require__(9515)
-const { kClose, kDestroy, kClosed, kDestroyed, kDispatch, kNoProxyAgent, kHttpProxyAgent, kHttpsProxyAgent } = __nccwpck_require__(1737)
-const ProxyAgent = __nccwpck_require__(1670)
-const Agent = __nccwpck_require__(2187)
+const DispatcherBase = __nccwpck_require__(1523)
+const { kClose, kDestroy, kClosed, kDestroyed, kDispatch, kNoProxyAgent, kHttpProxyAgent, kHttpsProxyAgent } = __nccwpck_require__(4177)
+const ProxyAgent = __nccwpck_require__(4030)
+const Agent = __nccwpck_require__(8595)
 
 const DEFAULT_PORTS = {
   'http:': 80,
@@ -41025,7 +41330,7 @@ module.exports = EnvHttpProxyAgent
 
 /***/ }),
 
-/***/ 4006:
+/***/ 2062:
 /***/ ((module) => {
 
 
@@ -41167,13 +41472,13 @@ module.exports = class FixedQueue {
 
 /***/ }),
 
-/***/ 9169:
+/***/ 4457:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
-const { InvalidArgumentError } = __nccwpck_require__(8953)
-const Client = __nccwpck_require__(6935)
+const { InvalidArgumentError } = __nccwpck_require__(9377)
+const Client = __nccwpck_require__(2863)
 
 class H2CClient extends Client {
   constructor (origin, clientOpts) {
@@ -41225,14 +41530,14 @@ module.exports = H2CClient
 
 /***/ }),
 
-/***/ 2907:
+/***/ 1699:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
 const assert = __nccwpck_require__(4589)
-const util = __nccwpck_require__(8085)
-const timers = __nccwpck_require__(2225)
+const util = __nccwpck_require__(2698)
+const timers = __nccwpck_require__(3593)
 const {
   HeadersTimeoutError,
   HeadersOverflowError,
@@ -41242,7 +41547,7 @@ const {
   HTTPParserError,
   ResponseContentLengthMismatchError,
   ResponseExceededMaxSizeError
-} = __nccwpck_require__(8953)
+} = __nccwpck_require__(9377)
 const {
   kUrl,
   kReset,
@@ -41265,7 +41570,7 @@ const {
   kResume,
   kHTTPContext,
   kMaxHeadersSize
-} = __nccwpck_require__(1737)
+} = __nccwpck_require__(4177)
 
 const FastBuffer = Buffer[Symbol.species]
 const removeAllListeners = util.removeAllListeners
@@ -41336,11 +41641,11 @@ function getMilo () {
   // Milo modules compile WASM on load; defer loading until the parser is needed.
   if (useWasmSIMD) {
     try {
-      miloPackage = __nccwpck_require__(1287)
+      miloPackage = __nccwpck_require__(7071)
     } catch {}
   }
 
-  miloPackage = miloPackage || __nccwpck_require__(9127)
+  miloPackage = miloPackage || __nccwpck_require__(4399)
   miloInstance = miloPackage.setup()
   return miloInstance
 }
@@ -42297,16 +42602,17 @@ module.exports = { H1Parser, getMiloEnabled, setMiloEnabled }
 
 /***/ }),
 
-/***/ 1222:
+/***/ 2990:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
 const { AsyncResource } = __nccwpck_require__(6698)
-const { PoolStats } = __nccwpck_require__(1304)
-const DispatcherBase = __nccwpck_require__(9515)
-const FixedQueue = __nccwpck_require__(4006)
-const { kConnected, kSize, kRunning, kPending, kQueued, kBusy, kFree, kUrl, kClose, kDestroy, kDispatch } = __nccwpck_require__(1737)
+const { PoolStats } = __nccwpck_require__(240)
+const DispatcherBase = __nccwpck_require__(1523)
+const FixedQueue = __nccwpck_require__(2062)
+const { kConnected, kSize, kRunning, kPending, kQueued, kBusy, kFree, kUrl, kClose, kDestroy, kDispatch, kQueuedAbort } = __nccwpck_require__(4177)
+const { createAbortedController } = __nccwpck_require__(4733)
 
 const kClients = Symbol('clients')
 const kNeedDrain = Symbol('needDrain')
@@ -42325,6 +42631,8 @@ const kAddClient = Symbol('add client')
 const kRemoveClient = Symbol('remove client')
 const kRetireClient = Symbol('retire client')
 const kRetiring = Symbol('retiring clients')
+const kShiftQueue = Symbol('shift queue')
+const kAbortQueued = Symbol('abort queued')
 
 // Closes every live client, including clients that have been
 // taken out of rotation but are still finishing their own
@@ -42338,6 +42646,8 @@ class QueuedRequest extends AsyncResource {
     super('UNDICI_POOL_QUEUED_REQUEST')
     this.opts = opts
     this.handler = handler
+    // Cleared once the request leaves the queue, so a late abort is ignored.
+    this.queued = true
   }
 
   dispatch (dispatcher) {
@@ -42377,17 +42687,15 @@ class PoolBase extends DispatcherBase {
       return
     }
 
-    const queue = this[kQueue]
     let needDrain = false
 
     this[kOnClientDrain](client)
 
     while (!needDrain) {
-      const item = queue.shift()
+      const item = this[kShiftQueue]()
       if (!item) {
         break
       }
-      this[kQueued]--
       needDrain = !item.dispatch(client)
     }
 
@@ -42400,7 +42708,7 @@ class PoolBase extends DispatcherBase {
       // negotiated and hit maxConcurrentStreams. Hand the rest to other
       // clients, creating new ones up to the connection limit, instead of
       // leaving them for this client to drain one batch at a time.
-      if (!queue.isEmpty()) {
+      if (this[kQueued] > 0) {
         return this[kDrainQueue](origin, targets)
       }
     }
@@ -42410,7 +42718,7 @@ class PoolBase extends DispatcherBase {
       this.emit('drain', origin, [this, ...targets])
     }
 
-    if (this[kClosedResolve] && queue.isEmpty()) {
+    if (this[kClosedResolve] && this[kQueued] === 0) {
       return closeClients(this).then(this[kClosedResolve])
     }
   }
@@ -42420,23 +42728,31 @@ class PoolBase extends DispatcherBase {
   [kOnClientDrain] () {}
 
   [kDrainQueue] (origin, targets) {
-    const queue = this[kQueue]
     let hasDispatcher = true
 
-    while (!queue.isEmpty()) {
-      const dispatcher = this[kGetDispatcher]()
+    while (this[kQueued] > 0) {
+      let dispatcher
+      try {
+        dispatcher = this[kGetDispatcher]()
+      } catch (err) {
+        // Selection failed before a dispatcher took ownership of this item.
+        const item = this[kShiftQueue]()
+        item.runInAsyncScope(item.handler.onResponseError, item.handler, null, err)
+        // The error handler may synchronously dispatch and consume capacity.
+        hasDispatcher = !this.destroyed && this[kHasDispatcher](false)
+        continue
+      }
       if (!dispatcher) {
         hasDispatcher = false
         break
       }
 
-      const item = queue.shift()
-      this[kQueued]--
+      const item = this[kShiftQueue]()
 
       if (!item.dispatch(dispatcher)) {
         dispatcher[kNeedDrain] = true
         this[kOnClientBusy](dispatcher)
-        hasDispatcher = this[kHasDispatcher]()
+        hasDispatcher = this[kHasDispatcher](false)
         if (!hasDispatcher) {
           break
         }
@@ -42448,8 +42764,45 @@ class PoolBase extends DispatcherBase {
       this.emit('drain', origin, [this, ...targets])
     }
 
-    if (this[kClosedResolve] && queue.isEmpty()) {
+    if (this[kClosedResolve] && this[kQueued] === 0) {
       return closeClients(this).then(this[kClosedResolve])
+    }
+  }
+
+  // Aborted requests stay in the queue as tombstones (queued === false) and
+  // are skipped here; kQueued only counts the live ones.
+  [kShiftQueue] () {
+    const queue = this[kQueue]
+    let item = queue.shift()
+    while (item !== null && item.queued === false) {
+      item = queue.shift()
+    }
+
+    if (item !== null) {
+      this[kQueued]--
+      item.queued = false
+    }
+
+    return item
+  }
+
+  // Called through the handler's kQueuedAbort hook when a queued request is
+  // aborted.
+  [kAbortQueued] (item, reason) {
+    if (!item.queued) {
+      return
+    }
+
+    const { handler } = item
+    item.queued = false
+    item.opts = null
+    item.handler = null
+    this[kQueued]--
+
+    item.runInAsyncScope(handler.onResponseError, handler, createAbortedController(reason), reason)
+
+    if (this[kClosedResolve] && this[kQueued] === 0) {
+      closeClients(this).then(this[kClosedResolve])
     }
   }
 
@@ -42514,7 +42867,7 @@ class PoolBase extends DispatcherBase {
   }
 
   [kClose] () {
-    if (this[kQueue].isEmpty()) {
+    if (this[kQueued] === 0) {
       return closeClients(this)
     } else {
       return new Promise((resolve) => {
@@ -42525,7 +42878,7 @@ class PoolBase extends DispatcherBase {
 
   [kDestroy] (err) {
     while (true) {
-      const item = this[kQueue].shift()
+      const item = this[kShiftQueue]()
       if (!item) {
         break
       }
@@ -42546,9 +42899,17 @@ class PoolBase extends DispatcherBase {
     const dispatcher = this[kGetDispatcher]()
 
     if (!dispatcher) {
+      const item = new QueuedRequest(opts, handler)
       this[kNeedDrain] = true
-      this[kQueue].push(new QueuedRequest(opts, handler))
+      this[kQueue].push(item)
       this[kQueued]++
+
+      const onQueued = opts[kQueuedAbort]
+      if (onQueued !== undefined) {
+        // Give the handler a way to remove the request from the queue as soon
+        // as it is aborted.
+        onQueued((reason) => this[kAbortQueued](item, reason))
+      }
     } else if (!dispatcher.dispatch(opts, handler)) {
       dispatcher[kNeedDrain] = true
       this[kOnClientBusy](dispatcher)
@@ -42651,7 +43012,7 @@ module.exports = {
 
 /***/ }),
 
-/***/ 7638:
+/***/ 8670:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
@@ -42668,14 +43029,14 @@ const {
   kHasDispatcher,
   kRemoveClient,
   kRetireClient
-} = __nccwpck_require__(1222)
-const Client = __nccwpck_require__(6935)
+} = __nccwpck_require__(2990)
+const Client = __nccwpck_require__(2863)
 const {
   InvalidArgumentError
-} = __nccwpck_require__(8953)
-const util = __nccwpck_require__(8085)
-const { kConnecting, kHTTPContext, kUrl, kQueued } = __nccwpck_require__(1737)
-const buildConnector = __nccwpck_require__(4458)
+} = __nccwpck_require__(9377)
+const util = __nccwpck_require__(2698)
+const { kConnecting, kHTTPContext, kHTTP2Session, kRemoteSettings, kUrl, kQueued } = __nccwpck_require__(4177)
+const buildConnector = __nccwpck_require__(7570)
 
 const kOptions = Symbol('options')
 const kConnections = Symbol('connections')
@@ -42772,12 +43133,25 @@ class Pool extends PoolBase {
       }
 
       if (client === this[kProtocolProbe]) {
-        // An h2 Client's drain event releases the requests accumulated during
-        // negotiation onto that Client. If ALPN selected h1, release the probe
-        // immediately and restore normal Pool fan-out instead.
-        if (this[kProtocol] !== 'h2') {
-          this[kProtocolProbe] = null
-          this[kDrainQueue](origin, targets.slice(1))
+        const releaseProbe = () => {
+          if (client === this[kProtocolProbe]) {
+            this[kProtocolProbe] = null
+            // An empty queue must not release backpressure when this client
+            // is still saturated and the connection limit prevents fan-out.
+            // Check capacity without invoking a factory for unused capacity.
+            if (!this.destroyed && (this[kQueued] > 0 || (!this.closed && this[kHasDispatcher](false)))) {
+              this[kDrainQueue](origin, targets.slice(1))
+            }
+          }
+        }
+        const session = client[kHTTP2Session]
+        // A peer's stream limit can keep the probe busy indefinitely. Once
+        // SETTINGS arrive, queued work may need another connection without
+        // waiting for this client's drain event.
+        if (this[kProtocol] !== 'h2' || session[kRemoteSettings]) {
+          releaseProbe()
+        } else {
+          session.once('remoteSettings', releaseProbe)
         }
       }
     })
@@ -42856,7 +43230,7 @@ class Pool extends PoolBase {
     }
   }
 
-  [kHasDispatcher] () {
+  [kHasDispatcher] (create = true) {
     const clientTtlOption = this[kOptions].clientTtl
     for (let i = 0; i < this[kClients].length; i++) {
       const client = this[kClients][i]
@@ -42874,7 +43248,7 @@ class Pool extends PoolBase {
     }
 
     if (!this[kConnections] || this[kClients].length < this[kConnections]) {
-      createClient(this)
+      if (create) createClient(this)
       return true
     }
 
@@ -42887,21 +43261,21 @@ module.exports = Pool
 
 /***/ }),
 
-/***/ 1670:
+/***/ 4030:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
-const { kProxy, kClose, kDestroy, kDispatch } = __nccwpck_require__(1737)
-const Agent = __nccwpck_require__(2187)
-const Pool = __nccwpck_require__(7638)
-const DispatcherBase = __nccwpck_require__(9515)
-const { InvalidArgumentError, RequestAbortedError, SecureProxyConnectionError, ProxyConnectionError } = __nccwpck_require__(8953)
-const buildConnector = __nccwpck_require__(4458)
-const Client = __nccwpck_require__(6935)
-const { channels } = __nccwpck_require__(380)
-const Socks5ProxyAgent = __nccwpck_require__(3109)
-const { hasSafeIterator } = __nccwpck_require__(8085)
+const { kProxy, kClose, kDestroy, kDispatch } = __nccwpck_require__(4177)
+const Agent = __nccwpck_require__(8595)
+const Pool = __nccwpck_require__(8670)
+const DispatcherBase = __nccwpck_require__(1523)
+const { InvalidArgumentError, RequestAbortedError, SecureProxyConnectionError, ProxyConnectionError } = __nccwpck_require__(9377)
+const buildConnector = __nccwpck_require__(7570)
+const Client = __nccwpck_require__(2863)
+const { channels } = __nccwpck_require__(2260)
+const Socks5ProxyAgent = __nccwpck_require__(8637)
+const { hasSafeIterator } = __nccwpck_require__(2698)
 
 const kAgent = Symbol('proxy agent')
 const kClient = Symbol('proxy client')
@@ -43051,8 +43425,10 @@ class ProxyAgent extends DispatcherBase {
           headers: this[kProxyHeaders],
           connect,
           factory: agentFactory,
-          username: opts.username || username,
-          password: opts.password || password,
+          // Socks5ProxyAgent decodes the credentials embedded in the URI;
+          // the URL getters return them still percent-encoded.
+          username: opts.username,
+          password: opts.password,
           connectTimeout,
           proxyTls: opts.proxyTls,
           requestTls: opts.requestTls
@@ -43312,14 +43688,14 @@ module.exports = ProxyAgent
 
 /***/ }),
 
-/***/ 448:
+/***/ 2776:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
-const Dispatcher = __nccwpck_require__(273)
-const RetryHandler = __nccwpck_require__(1406)
-const { kOriginless, kUrl } = __nccwpck_require__(1737)
+const Dispatcher = __nccwpck_require__(7849)
+const RetryHandler = __nccwpck_require__(374)
+const { kOriginless, kUrl } = __nccwpck_require__(4177)
 
 class RetryAgent extends Dispatcher {
   #agent = null
@@ -43367,7 +43743,7 @@ module.exports = RetryAgent
 
 /***/ }),
 
-/***/ 1014:
+/***/ 3614:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
@@ -43382,14 +43758,14 @@ const {
   kRemoveClient,
   kRetireClient,
   kDrainQueue
-} = __nccwpck_require__(1222)
-const Client = __nccwpck_require__(6935)
+} = __nccwpck_require__(2990)
+const Client = __nccwpck_require__(2863)
 const {
   InvalidArgumentError
-} = __nccwpck_require__(8953)
-const util = __nccwpck_require__(8085)
-const { kUrl, kQueued } = __nccwpck_require__(1737)
-const buildConnector = __nccwpck_require__(4458)
+} = __nccwpck_require__(9377)
+const util = __nccwpck_require__(2698)
+const { kUrl, kQueued } = __nccwpck_require__(4177)
+const buildConnector = __nccwpck_require__(7570)
 
 const kOptions = Symbol('options')
 const kConnections = Symbol('connections')
@@ -43543,7 +43919,7 @@ module.exports = RoundRobinPool
 
 /***/ }),
 
-/***/ 3109:
+/***/ 8637:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
@@ -43551,13 +43927,13 @@ module.exports = RoundRobinPool
 const { URL } = __nccwpck_require__(3136)
 
 let tls // include tls conditionally since it is not always available
-const DispatcherBase = __nccwpck_require__(9515)
-const { ConnectTimeoutError, InvalidArgumentError } = __nccwpck_require__(8953)
-const { Socks5Client, STATES } = __nccwpck_require__(6284)
-const { kBusy, kConnected, kDispatch, kClose, kDestroy } = __nccwpck_require__(1737)
-const Pool = __nccwpck_require__(7638)
-const buildConnector = __nccwpck_require__(4458)
-const { setupConnectTimeout } = __nccwpck_require__(8085)
+const DispatcherBase = __nccwpck_require__(1523)
+const { ConnectTimeoutError, InvalidArgumentError } = __nccwpck_require__(9377)
+const { Socks5Client, STATES } = __nccwpck_require__(9764)
+const { kBusy, kConnected, kDispatch, kClose, kDestroy } = __nccwpck_require__(4177)
+const Pool = __nccwpck_require__(8670)
+const buildConnector = __nccwpck_require__(7570)
+const { setupConnectTimeout } = __nccwpck_require__(2698)
 const { debuglog } = __nccwpck_require__(7975)
 
 const debug = debuglog('undici:socks5-proxy')
@@ -43900,7 +44276,7 @@ module.exports = Socks5ProxyAgent
 
 /***/ }),
 
-/***/ 1462:
+/***/ 6830:
 /***/ ((module) => {
 
 
@@ -43940,7 +44316,7 @@ module.exports = {
 
 /***/ }),
 
-/***/ 2335:
+/***/ 5367:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
@@ -43949,9 +44325,9 @@ module.exports = {
 // this version number must be increased to avoid conflicts.
 const globalDispatcher = Symbol.for('undici.globalDispatcher.2')
 const legacyGlobalDispatcher = Symbol.for('undici.globalDispatcher.1')
-const { InvalidArgumentError } = __nccwpck_require__(8953)
-const Agent = __nccwpck_require__(2187)
-const Dispatcher1Wrapper = __nccwpck_require__(6568)
+const { InvalidArgumentError } = __nccwpck_require__(9377)
+const Agent = __nccwpck_require__(8595)
+const Dispatcher1Wrapper = __nccwpck_require__(7344)
 
 // Fallback storage for when globalThis is not extensible (e.g. frozen)
 let fallbackDispatcher
@@ -44029,13 +44405,13 @@ module.exports = {
 
 /***/ }),
 
-/***/ 7502:
+/***/ 7670:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
-const util = __nccwpck_require__(8085)
-const { kRedirectCacheControl } = __nccwpck_require__(1737)
+const util = __nccwpck_require__(2698)
+const { kRedirectCacheControl } = __nccwpck_require__(4177)
 const {
   parseCacheControlHeader,
   hasInvalidCacheControlDirective,
@@ -44043,7 +44419,7 @@ const {
   hasVaryStar,
   isInvalidOrWildcardVaryHeader,
   isEtagUsable
-} = __nccwpck_require__(7413)
+} = __nccwpck_require__(9597)
 
 /**
  * A suppressed redirect hop recorded by the redirect handler. Carried on
@@ -44055,7 +44431,7 @@ const {
  * @property {import('../../types/header.d.ts').IncomingHttpHeaders} headers The hop's response headers.
  * @property {number} receivedAt The time the hop's response headers were received.
  */
-const { parseHttpDate } = __nccwpck_require__(3067)
+const { parseHttpDate } = __nccwpck_require__(8243)
 
 function noop () {}
 
@@ -44446,7 +44822,7 @@ class CacheHandler {
         deleteCachedValue(this.#store, this.#cacheKey)
       }
 
-      // Don't have anything to tell us this response is cachable and we're not
+      // Don't have anything to tell us this response is cacheable and we're not
       //  caching by default
       return downstreamOnHeaders()
     }
@@ -45258,7 +45634,7 @@ module.exports = CacheHandler
 
 /***/ }),
 
-/***/ 5671:
+/***/ 5119:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
@@ -45399,7 +45775,7 @@ module.exports = CacheRevalidationHandler
 
 /***/ }),
 
-/***/ 5405:
+/***/ 5029:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
@@ -45482,12 +45858,12 @@ module.exports = class DecoratorHandler {
 
 /***/ }),
 
-/***/ 2121:
+/***/ 5185:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
-const { RequestAbortedError } = __nccwpck_require__(8953)
+const { RequestAbortedError } = __nccwpck_require__(9377)
 
 /**
  * @typedef {import('../../types/dispatcher.d.ts').default.DispatchHandler} DispatchHandler
@@ -46029,15 +46405,15 @@ module.exports = DeduplicationHandler
 
 /***/ }),
 
-/***/ 7128:
+/***/ 4320:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
-const util = __nccwpck_require__(8085)
+const util = __nccwpck_require__(2698)
 const assert = __nccwpck_require__(4589)
-const { InvalidArgumentError, MaxRedirectsError } = __nccwpck_require__(8953)
-const { kRequestOrigin, kRedirectCacheControl } = __nccwpck_require__(1737)
+const { InvalidArgumentError, MaxRedirectsError } = __nccwpck_require__(9377)
+const { kRequestOrigin, kRedirectCacheControl } = __nccwpck_require__(4177)
 
 const redirectableStatusCodes = [300, 301, 302, 303, 307, 308]
 
@@ -46320,20 +46696,20 @@ module.exports = RedirectHandler
 
 /***/ }),
 
-/***/ 1406:
+/***/ 374:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 const assert = __nccwpck_require__(4589)
 
-const { kRetryHandlerDefaultRetry } = __nccwpck_require__(1737)
-const { RequestRetryError, RequestAbortedError } = __nccwpck_require__(8953)
+const { kRetryHandlerDefaultRetry, kQueuedAbort } = __nccwpck_require__(4177)
+const { RequestRetryError, RequestAbortedError } = __nccwpck_require__(9377)
 const {
   hasSafeIterator,
   isDisturbed,
   parseRangeHeader,
   wrapRequestBody
-} = __nccwpck_require__(8085)
+} = __nccwpck_require__(2698)
 
 function calculateRetryAfterHeader (retryAfter) {
   const retryTime = new Date(retryAfter).getTime()
@@ -46423,6 +46799,11 @@ class RetryController {
 }
 
 class RetryHandler {
+  // Takes the retry that waits for a connection out of its queue.
+  #queuedCancel = null
+  // Whether retries are dispatched with a hook that sets #queuedCancel.
+  #tracksQueuedRetry = false
+
   constructor (opts, { dispatch, handler }) {
     const { retryOptions, ...dispatchOpts } = opts
     const {
@@ -46886,6 +47267,18 @@ class RetryHandler {
       }
     }
 
+    if (!this.#tracksQueuedRetry) {
+      // The consumer's controller still targets the earlier attempt, so an
+      // abort would not reach a retry that waits for a connection. Keep the
+      // function that takes it out of its queue; the caller's hook still runs.
+      this.#tracksQueuedRetry = true
+      const onQueued = this.opts[kQueuedAbort]
+      this.opts[kQueuedAbort] = (cancel) => {
+        this.#queuedCancel = cancel
+        onQueued?.(cancel)
+      }
+    }
+
     try {
       this.retryCountCheckpoint = this.retryCount
       this.dispatch(this.opts, this)
@@ -46947,6 +47340,15 @@ class RetryHandler {
   }
 
   #onAbort (reason) {
+    // A retry that waits for a connection is taken out of its queue: its
+    // dispatcher fails it with an aborted controller, so onResponseError passes
+    // the abort on instead of retrying. Once the retry started, this does nothing.
+    const cancel = this.#queuedCancel
+    if (cancel !== null) {
+      this.#queuedCancel = null
+      cancel(reason ?? new RequestAbortedError())
+    }
+
     // A consumer abort lands on the controller proxy. If the retry policy is
     // still deciding (typically holding a backoff timer), cancel the wait and
     // surface the abort immediately instead of letting the request hang until
@@ -47013,17 +47415,17 @@ module.exports = RetryHandler
 
 /***/ }),
 
-/***/ 8256:
+/***/ 1624:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
 const assert = __nccwpck_require__(4589)
 const { Readable } = __nccwpck_require__(7075)
-const util = __nccwpck_require__(8085)
-const CacheHandler = __nccwpck_require__(7502)
-const MemoryCacheStore = __nccwpck_require__(9191)
-const CacheRevalidationHandler = __nccwpck_require__(5671)
+const util = __nccwpck_require__(2698)
+const CacheHandler = __nccwpck_require__(7670)
+const MemoryCacheStore = __nccwpck_require__(2063)
+const CacheRevalidationHandler = __nccwpck_require__(5119)
 const {
   assertCacheStore,
   assertCacheMethods,
@@ -47034,9 +47436,11 @@ const {
   isInvalidOrWildcardVaryHeader,
   parseVaryHeader,
   isEtagUsable
-} = __nccwpck_require__(7413)
-const { AbortError } = __nccwpck_require__(8953)
-const { parseHttpDate } = __nccwpck_require__(3067)
+} = __nccwpck_require__(9597)
+const { AbortError } = __nccwpck_require__(9377)
+const { kQueuedAbort } = __nccwpck_require__(4177)
+const { parseHttpDate } = __nccwpck_require__(8243)
+const { kInterceptorKind } = __nccwpck_require__(4177)
 
 /**
  * @param {(string | RegExp)[] | undefined} origins
@@ -47559,7 +47963,10 @@ function handleResult (
         dispatch(
           {
             ...opts,
-            headers
+            headers,
+            // The revalidation is not the caller's request: aborting the
+            // caller must not cancel it while it waits for a connection.
+            [kQueuedAbort]: undefined
           },
           new CacheHandler(globalOpts, cacheKey, {
             // Silent handler that just updates the cache
@@ -47683,7 +48090,7 @@ module.exports = (opts = {}) => {
     }
   }
 
-  return (dispatch, interceptorOrigin) => {
+  const interceptor = (dispatch, interceptorOrigin) => {
     return (opts, handler) => {
       const requestOrigin = getInterceptorOrigin(opts, interceptorOrigin)
       if (!requestOrigin || arrayIncludes(safeMethodsToNotCache, opts.method)) {
@@ -47786,20 +48193,22 @@ module.exports = (opts = {}) => {
       }
     }
   }
+  interceptor[kInterceptorKind] = 'cache'
+  return interceptor
 }
 
 
 /***/ }),
 
-/***/ 4719:
+/***/ 5815:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
 const { createInflate, createGunzip, createBrotliDecompress, createZstdDecompress, constants } = __nccwpck_require__(8522)
 const { pipeline, Transform: TransformStream } = __nccwpck_require__(7075)
-const { InvalidArgumentError, ResponseExceededMaxSizeError } = __nccwpck_require__(8953)
-const DecoratorHandler = __nccwpck_require__(5405)
+const { InvalidArgumentError, ResponseExceededMaxSizeError } = __nccwpck_require__(9377)
+const DecoratorHandler = __nccwpck_require__(5029)
 
 /** @typedef {import('node:stream').Transform} Transform */
 /** @typedef {import('node:stream').Transform} Controller */
@@ -47900,8 +48309,6 @@ function createMaxSizeLimiter (maxSize) {
     }
   })
 }
-
-let warningEmitted = /** @type {boolean} */ (false)
 
 /**
  * @typedef {Object} DecompressHandlerOptions
@@ -48346,15 +48753,6 @@ class DecompressHandler extends DecoratorHandler {
  * @returns {Function} - Interceptor function
  */
 function createDecompressInterceptor (options = {}) {
-  // Emit experimental warning only once
-  if (!warningEmitted) {
-    process.emitWarning(
-      'DecompressInterceptor is experimental and subject to change',
-      'ExperimentalWarning'
-    )
-    warningEmitted = true
-  }
-
   return (dispatch) => {
     return (opts, handler) => {
       if (opts.method === 'HEAD') {
@@ -48372,15 +48770,16 @@ module.exports = createDecompressInterceptor
 
 /***/ }),
 
-/***/ 8102:
+/***/ 9038:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
 const diagnosticsChannel = __nccwpck_require__(3053)
-const util = __nccwpck_require__(8085)
-const DeduplicationHandler = __nccwpck_require__(2121)
-const { getInterceptorOrigin, normalizeHeaders, makeCacheKey, makeDeduplicationKey } = __nccwpck_require__(7413)
+const util = __nccwpck_require__(2698)
+const DeduplicationHandler = __nccwpck_require__(5185)
+const { getInterceptorOrigin, normalizeHeaders, makeCacheKey, makeDeduplicationKey } = __nccwpck_require__(9597)
+const { kInterceptorKind } = __nccwpck_require__(4177)
 
 const pendingRequestsChannel = diagnosticsChannel.channel('undici:request:pending-requests')
 
@@ -48434,7 +48833,7 @@ module.exports = (opts = {}) => {
    */
   const pendingRequests = new Map()
 
-  return (dispatch, interceptorOrigin) => {
+  const interceptor = (dispatch, interceptorOrigin) => {
     return (opts, handler) => {
       const requestOrigin = getInterceptorOrigin(opts, interceptorOrigin)
       if (!requestOrigin || opts.upgrade || methods.includes(opts.method) === false) {
@@ -48492,20 +48891,22 @@ module.exports = (opts = {}) => {
       return dispatch(opts, deduplicationHandler)
     }
   }
+  interceptor[kInterceptorKind] = 'deduplicate'
+  return interceptor
 }
 
 
 /***/ }),
 
-/***/ 4717:
+/***/ 3525:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 const { isIP } = __nccwpck_require__(7030)
 const { lookup } = __nccwpck_require__(610)
-const DecoratorHandler = __nccwpck_require__(5405)
-const { InvalidArgumentError, InformationalError } = __nccwpck_require__(8953)
-const { kRequestOrigin } = __nccwpck_require__(1737)
+const DecoratorHandler = __nccwpck_require__(5029)
+const { InvalidArgumentError, InformationalError } = __nccwpck_require__(9377)
+const { kRequestOrigin } = __nccwpck_require__(4177)
 const maxInt = Math.pow(2, 31) - 1
 
 function hasSafeIterator (headers) {
@@ -49097,13 +49498,13 @@ module.exports = interceptorOpts => {
 
 /***/ }),
 
-/***/ 402:
+/***/ 1706:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
-const { InvalidArgumentError, RequestAbortedError } = __nccwpck_require__(8953)
-const DecoratorHandler = __nccwpck_require__(5405)
+const { InvalidArgumentError, RequestAbortedError } = __nccwpck_require__(9377)
+const DecoratorHandler = __nccwpck_require__(5029)
 
 class DumpHandler extends DecoratorHandler {
   #maxSize = 1024 * 1024
@@ -49203,15 +49604,16 @@ module.exports = createDumpInterceptor
 
 /***/ }),
 
-/***/ 9700:
+/***/ 7148:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
-const RedirectHandler = __nccwpck_require__(7128)
+const RedirectHandler = __nccwpck_require__(4320)
+const { kInterceptorKind } = __nccwpck_require__(4177)
 
 function createRedirectInterceptor ({ maxRedirections: defaultMaxRedirections, throwOnMaxRedirect: defaultThrowOnMaxRedirect, stripHeadersOnRedirect: defaultStripHeadersOnRedirect, stripHeadersOnCrossOriginRedirect: defaultStripHeadersOnCrossOriginRedirect } = {}) {
-  return (dispatch) => {
+  const interceptor = (dispatch) => {
     return function Intercept (opts, handler) {
       const { maxRedirections = defaultMaxRedirections, throwOnMaxRedirect = defaultThrowOnMaxRedirect, stripHeadersOnRedirect = defaultStripHeadersOnRedirect, stripHeadersOnCrossOriginRedirect = defaultStripHeadersOnCrossOriginRedirect, ...rest } = opts
 
@@ -49224,6 +49626,8 @@ function createRedirectInterceptor ({ maxRedirections: defaultMaxRedirections, t
       return dispatch(dispatchOpts, redirectHandler)
     }
   }
+  interceptor[kInterceptorKind] = 'redirect'
+  return interceptor
 }
 
 module.exports = createRedirectInterceptor
@@ -49231,14 +49635,14 @@ module.exports = createRedirectInterceptor
 
 /***/ }),
 
-/***/ 6528:
+/***/ 5192:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
 // const { parseHeaders } = require('../core/util')
-const DecoratorHandler = __nccwpck_require__(5405)
-const { InvalidArgumentError, ResponseError } = __nccwpck_require__(8953)
+const DecoratorHandler = __nccwpck_require__(5029)
+const { InvalidArgumentError, ResponseError } = __nccwpck_require__(9377)
 
 const defaultMaxSize = 1024 * 1024
 
@@ -49377,11 +49781,11 @@ module.exports = (opts = {}) => {
 
 /***/ }),
 
-/***/ 8156:
+/***/ 5316:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
-const RetryHandler = __nccwpck_require__(1406)
+const RetryHandler = __nccwpck_require__(374)
 
 module.exports = globalOpts => {
   return dispatch => {
@@ -49403,13 +49807,13 @@ module.exports = globalOpts => {
 
 /***/ }),
 
-/***/ 9482:
+/***/ 6866:
 /***/ ((__unused_webpack_module, exports, __nccwpck_require__) => {
 
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.SPECIAL_HEADERS = exports.MINOR = exports.MAJOR = exports.HTAB_SP_VCHAR_OBS_TEXT = exports.QUOTED_STRING = exports.CONNECTION_TOKEN_CHARS = exports.HEADER_CHARS = exports.TOKEN = exports.HEX = exports.URL_CHAR = exports.USERINFO_CHARS = exports.MARK = exports.ALPHANUM = exports.NUM = exports.HEX_MAP = exports.NUM_MAP = exports.ALPHA = exports.STATUSES_HTTP = exports.H_METHOD_MAP = exports.METHOD_MAP = exports.METHODS_RTSP = exports.METHODS_ICE = exports.METHODS_HTTP = exports.HEADER_STATE = exports.FINISH = exports.STATUSES = exports.METHODS = exports.LENIENT_FLAGS = exports.FLAGS = exports.TYPE = exports.ERROR = void 0;
-const utils_1 = __nccwpck_require__(8850);
+const utils_1 = __nccwpck_require__(7290);
 // Emums
 exports.ERROR = {
     OK: 0,
@@ -49941,7 +50345,7 @@ exports["default"] = {
 
 /***/ }),
 
-/***/ 6304:
+/***/ 776:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 /* module decorator */ module = __nccwpck_require__.nmd(module);
@@ -49964,7 +50368,7 @@ Object.defineProperty(module, 'exports', {
 
 /***/ }),
 
-/***/ 7240:
+/***/ 7984:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 /* module decorator */ module = __nccwpck_require__.nmd(module);
@@ -49987,7 +50391,7 @@ Object.defineProperty(module, 'exports', {
 
 /***/ }),
 
-/***/ 8850:
+/***/ 7290:
 /***/ ((__unused_webpack_module, exports) => {
 
 
@@ -50006,7 +50410,7 @@ function enumToMap(obj, filter = [], exceptions = []) {
 
 /***/ }),
 
-/***/ 9127:
+/***/ 4399:
 /***/ ((module) => {
 
 const wasmModule = new WebAssembly.Module(
@@ -51015,7 +51419,7 @@ module.exports = { wasmModule, noop, setup, simple }
 
 /***/ }),
 
-/***/ 1287:
+/***/ 7071:
 /***/ ((module) => {
 
 const wasmModule = new WebAssembly.Module(
@@ -52024,13 +52428,13 @@ module.exports = { wasmModule, noop, setup, simple }
 
 /***/ }),
 
-/***/ 1683:
+/***/ 7083:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
-const { kClients } = __nccwpck_require__(1737)
-const Agent = __nccwpck_require__(2187)
+const { kClients } = __nccwpck_require__(4177)
+const Agent = __nccwpck_require__(8595)
 const {
   kAgent,
   kMockAgentSet,
@@ -52048,14 +52452,14 @@ const {
   kMockAgentAcceptsNonStandardSearchParameters,
   kMockCallHistoryAddLog,
   kIgnoreTrailingSlash
-} = __nccwpck_require__(5459)
-const MockClient = __nccwpck_require__(1391)
-const MockPool = __nccwpck_require__(6846)
-const { matchValue, normalizeSearchParams, buildAndValidateMockOptions, normalizeOrigin } = __nccwpck_require__(3111)
-const { InvalidArgumentError, UndiciError } = __nccwpck_require__(8953)
-const Dispatcher = __nccwpck_require__(273)
-const PendingInterceptorsFormatter = __nccwpck_require__(5836)
-const { MockCallHistory } = __nccwpck_require__(2529)
+} = __nccwpck_require__(7803)
+const MockClient = __nccwpck_require__(2711)
+const MockPool = __nccwpck_require__(5686)
+const { matchValue, normalizeSearchParams, buildAndValidateMockOptions, normalizeOrigin } = __nccwpck_require__(7423)
+const { InvalidArgumentError, UndiciError } = __nccwpck_require__(9377)
+const Dispatcher = __nccwpck_require__(7849)
+const PendingInterceptorsFormatter = __nccwpck_require__(388)
+const { MockCallHistory } = __nccwpck_require__(3881)
 
 class MockAgent extends Dispatcher {
   constructor (opts = {}) {
@@ -52286,13 +52690,13 @@ module.exports = MockAgent
 
 /***/ }),
 
-/***/ 2529:
+/***/ 3881:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
-const { kMockCallHistoryAddLog } = __nccwpck_require__(5459)
-const { InvalidArgumentError } = __nccwpck_require__(8953)
+const { kMockCallHistoryAddLog } = __nccwpck_require__(7803)
+const { InvalidArgumentError } = __nccwpck_require__(9377)
 
 function handleFilterCallsWithOptions (criteria, options, handler, store, allLogs) {
   switch (options.operator) {
@@ -52541,14 +52945,14 @@ module.exports.MockCallHistoryLog = MockCallHistoryLog
 
 /***/ }),
 
-/***/ 1391:
+/***/ 2711:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
 const { promisify } = __nccwpck_require__(7975)
-const Client = __nccwpck_require__(6935)
-const { buildMockDispatch } = __nccwpck_require__(3111)
+const Client = __nccwpck_require__(2863)
+const { buildMockDispatch } = __nccwpck_require__(7423)
 const {
   kDispatches,
   kMockAgent,
@@ -52558,10 +52962,10 @@ const {
   kOriginalDispatch,
   kConnected,
   kIgnoreTrailingSlash
-} = __nccwpck_require__(5459)
-const { MockInterceptor } = __nccwpck_require__(7561)
-const Symbols = __nccwpck_require__(1737)
-const { InvalidArgumentError } = __nccwpck_require__(8953)
+} = __nccwpck_require__(7803)
+const { MockInterceptor } = __nccwpck_require__(1825)
+const Symbols = __nccwpck_require__(4177)
+const { InvalidArgumentError } = __nccwpck_require__(9377)
 
 /**
  * MockClient provides an API that extends the Client to influence the mockDispatches.
@@ -52616,12 +53020,12 @@ module.exports = MockClient
 
 /***/ }),
 
-/***/ 4235:
+/***/ 4131:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
-const { UndiciError } = __nccwpck_require__(8953)
+const { UndiciError } = __nccwpck_require__(9377)
 
 const kMockNotMatchedError = Symbol.for('undici.error.UND_MOCK_ERR_MOCK_NOT_MATCHED')
 
@@ -52652,12 +53056,12 @@ module.exports = {
 
 /***/ }),
 
-/***/ 7561:
+/***/ 1825:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
-const { getResponseData, buildKey, addMockDispatch } = __nccwpck_require__(3111)
+const { getResponseData, buildKey, addMockDispatch } = __nccwpck_require__(7423)
 const {
   kDispatches,
   kDispatchKey,
@@ -52666,9 +53070,9 @@ const {
   kContentLength,
   kMockDispatch,
   kIgnoreTrailingSlash
-} = __nccwpck_require__(5459)
-const { InvalidArgumentError } = __nccwpck_require__(8953)
-const { serializePathWithQuery } = __nccwpck_require__(8085)
+} = __nccwpck_require__(7803)
+const { InvalidArgumentError } = __nccwpck_require__(9377)
+const { serializePathWithQuery } = __nccwpck_require__(2698)
 const {
   types: {
     isPromise
@@ -52886,14 +53290,14 @@ module.exports.MockScope = MockScope
 
 /***/ }),
 
-/***/ 6846:
+/***/ 5686:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
 const { promisify } = __nccwpck_require__(7975)
-const Pool = __nccwpck_require__(7638)
-const { buildMockDispatch } = __nccwpck_require__(3111)
+const Pool = __nccwpck_require__(8670)
+const { buildMockDispatch } = __nccwpck_require__(7423)
 const {
   kDispatches,
   kMockAgent,
@@ -52903,10 +53307,10 @@ const {
   kOriginalDispatch,
   kConnected,
   kIgnoreTrailingSlash
-} = __nccwpck_require__(5459)
-const { MockInterceptor } = __nccwpck_require__(7561)
-const Symbols = __nccwpck_require__(1737)
-const { InvalidArgumentError } = __nccwpck_require__(8953)
+} = __nccwpck_require__(7803)
+const { MockInterceptor } = __nccwpck_require__(1825)
+const Symbols = __nccwpck_require__(4177)
+const { InvalidArgumentError } = __nccwpck_require__(9377)
 
 /**
  * MockPool provides an API that extends the Pool to influence the mockDispatches.
@@ -52961,7 +53365,7 @@ module.exports = MockPool
 
 /***/ }),
 
-/***/ 5459:
+/***/ 7803:
 /***/ ((module) => {
 
 
@@ -53000,12 +53404,12 @@ module.exports = {
 
 /***/ }),
 
-/***/ 3111:
+/***/ 7423:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
-const { MockNotMatchedError } = __nccwpck_require__(4235)
+const { MockNotMatchedError } = __nccwpck_require__(4131)
 const {
   kDispatches,
   kMockAgent,
@@ -53013,15 +53417,15 @@ const {
   kOrigin,
   kGetNetConnect,
   kTotalDispatchCount
-} = __nccwpck_require__(5459)
-const { serializePathWithQuery, parseHeaders } = __nccwpck_require__(8085)
+} = __nccwpck_require__(7803)
+const { serializePathWithQuery, parseHeaders } = __nccwpck_require__(2698)
 const { STATUS_CODES } = __nccwpck_require__(7067)
 const {
   types: {
     isPromise
   }
 } = __nccwpck_require__(7975)
-const { InvalidArgumentError } = __nccwpck_require__(8953)
+const { InvalidArgumentError } = __nccwpck_require__(9377)
 const requestAborted = Symbol('request aborted')
 
 function matchValue (match, value) {
@@ -53737,7 +54141,7 @@ module.exports = {
 
 /***/ }),
 
-/***/ 5836:
+/***/ 388:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
@@ -53787,17 +54191,17 @@ module.exports = class PendingInterceptorsFormatter {
 
 /***/ }),
 
-/***/ 6057:
+/***/ 7713:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
-const Agent = __nccwpck_require__(2187)
-const MockAgent = __nccwpck_require__(1683)
-const { SnapshotRecorder } = __nccwpck_require__(7312)
-const { InvalidArgumentError, UndiciError } = __nccwpck_require__(8953)
-const util = __nccwpck_require__(8085)
-const { validateSnapshotMode } = __nccwpck_require__(7545)
+const Agent = __nccwpck_require__(8595)
+const MockAgent = __nccwpck_require__(7083)
+const { SnapshotRecorder } = __nccwpck_require__(9752)
+const { InvalidArgumentError, UndiciError } = __nccwpck_require__(9377)
+const util = __nccwpck_require__(2698)
+const { validateSnapshotMode } = __nccwpck_require__(2865)
 
 const kSnapshotRecorder = Symbol('kSnapshotRecorder')
 const kSnapshotMode = Symbol('kSnapshotMode')
@@ -54165,17 +54569,17 @@ module.exports = SnapshotAgent
 
 /***/ }),
 
-/***/ 7312:
+/***/ 9752:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
 const { writeFile, readFile, mkdir } = __nccwpck_require__(1455)
-const { dirname, resolve } = __nccwpck_require__(4379)
+const { dirname, resolve } = __nccwpck_require__(6760)
 const { setTimeout, clearTimeout } = __nccwpck_require__(7997)
-const { InvalidArgumentError, UndiciError } = __nccwpck_require__(8953)
-const { setHeader } = __nccwpck_require__(8085)
-const { hashId, isUrlExcludedFactory, normalizeHeaders, createHeaderFilters } = __nccwpck_require__(7545)
+const { InvalidArgumentError, UndiciError } = __nccwpck_require__(9377)
+const { setHeader } = __nccwpck_require__(2698)
+const { hashId, isUrlExcludedFactory, normalizeHeaders, createHeaderFilters } = __nccwpck_require__(2865)
 
 /**
  * @typedef {Object} SnapshotRequestOptions
@@ -54796,14 +55200,14 @@ module.exports = { SnapshotRecorder, formatRequestKey, createRequestHash, filter
 
 /***/ }),
 
-/***/ 7545:
+/***/ 2865:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
-const { InvalidArgumentError } = __nccwpck_require__(8953)
-const { setHeader } = __nccwpck_require__(8085)
-const { runtimeFeatures } = __nccwpck_require__(8123)
+const { InvalidArgumentError } = __nccwpck_require__(9377)
+const { setHeader } = __nccwpck_require__(2698)
+const { runtimeFeatures } = __nccwpck_require__(6659)
 
 /**
  * @typedef {Object} HeaderFilters
@@ -54962,7 +55366,7 @@ module.exports = {
 
 /***/ }),
 
-/***/ 7413:
+/***/ 9597:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
@@ -54973,10 +55377,10 @@ const {
   hasSafeIterator,
   isValidHTTPToken,
   setHeader
-} = __nccwpck_require__(8085)
+} = __nccwpck_require__(2698)
 
-const { serializePathWithQuery } = __nccwpck_require__(8085)
-const { kRequestOrigin } = __nccwpck_require__(1737)
+const { serializePathWithQuery } = __nccwpck_require__(2698)
+const { kRequestOrigin } = __nccwpck_require__(4177)
 
 const MAX_DELTA_SECONDS = 2147483647
 const RESTRICTIVE_DIRECTIVE_NAMES = ['no-store', 'private', 'no-cache']
@@ -55617,7 +56021,7 @@ function isInvalidOrWildcardVaryHeader (varyHeader) {
 
 /**
  * Note: this deviates from the spec a little. Empty etags ("", W/"") are valid,
- *  however, including them in cached resposnes serves little to no purpose.
+ *  however, including them in cached responses serves little to no purpose.
  *
  * @see https://www.rfc-editor.org/rfc/rfc9110.html#name-etag
  *
@@ -55733,7 +56137,7 @@ module.exports = {
 
 /***/ }),
 
-/***/ 3067:
+/***/ 8243:
 /***/ ((module) => {
 
 
@@ -56410,7 +56814,7 @@ module.exports = {
 
 /***/ }),
 
-/***/ 8123:
+/***/ 6659:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
@@ -56510,7 +56914,7 @@ module.exports["default"] = instance
 
 /***/ }),
 
-/***/ 1304:
+/***/ 240:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
@@ -56522,7 +56926,7 @@ const {
   kSize,
   kFree,
   kQueued
-} = __nccwpck_require__(1737)
+} = __nccwpck_require__(4177)
 
 class ClientStats {
   constructor (client) {
@@ -56549,7 +56953,7 @@ module.exports = { ClientStats, PoolStats }
 
 /***/ }),
 
-/***/ 2225:
+/***/ 3593:
 /***/ ((module) => {
 
 
@@ -56748,7 +57152,7 @@ function refreshTimeout () {
   // method (e.g. mocked timers in tests).
   if (fastNowTimeout?.refresh) {
     fastNowTimeout.refresh()
-    // fastNowTimeout is not instantiated yet or refresh is not availabe,
+    // fastNowTimeout is not instantiated yet or refresh is not available,
     // create a new Timer.
   } else {
     clearTimeout(fastNowTimeout)
@@ -56981,21 +57385,21 @@ module.exports = {
 
 /***/ }),
 
-/***/ 1980:
+/***/ 804:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
 const assert = __nccwpck_require__(4589)
 
-const { kConstruct } = __nccwpck_require__(1737)
-const { urlEquals, getFieldValues } = __nccwpck_require__(3396)
-const { kEnumerableProperty, isDisturbed } = __nccwpck_require__(8085)
-const { webidl } = __nccwpck_require__(7481)
-const { cloneResponse, fromInnerResponse, getResponseState } = __nccwpck_require__(205)
-const { Request, fromInnerRequest, getRequestState } = __nccwpck_require__(9385)
-const { fetching } = __nccwpck_require__(6564)
-const { urlIsHttpHttpsScheme, readAllBytes } = __nccwpck_require__(6374)
+const { kConstruct } = __nccwpck_require__(4177)
+const { urlEquals, getFieldValues } = __nccwpck_require__(1484)
+const { kEnumerableProperty, isDisturbed } = __nccwpck_require__(2698)
+const { webidl } = __nccwpck_require__(769)
+const { cloneResponse, fromInnerResponse, getResponseState } = __nccwpck_require__(3317)
+const { Request, fromInnerRequest, getRequestState } = __nccwpck_require__(9697)
+const { fetching } = __nccwpck_require__(7532)
+const { urlIsHttpHttpsScheme, readAllBytes } = __nccwpck_require__(142)
 /**
  * @see https://w3c.github.io/ServiceWorker/#dfn-cache-batch-operation
  * @typedef {Object} CacheBatchOperation
@@ -57859,15 +58263,15 @@ module.exports = {
 
 /***/ }),
 
-/***/ 67:
+/***/ 1083:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
-const { Cache } = __nccwpck_require__(1980)
-const { webidl } = __nccwpck_require__(7481)
-const { kEnumerableProperty } = __nccwpck_require__(8085)
-const { kConstruct } = __nccwpck_require__(1737)
+const { Cache } = __nccwpck_require__(804)
+const { webidl } = __nccwpck_require__(769)
+const { kEnumerableProperty } = __nccwpck_require__(2698)
+const { kConstruct } = __nccwpck_require__(4177)
 
 class CacheStorage {
   /**
@@ -58024,14 +58428,14 @@ module.exports = {
 
 /***/ }),
 
-/***/ 3396:
+/***/ 1484:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
 const assert = __nccwpck_require__(4589)
-const { URLSerializer } = __nccwpck_require__(198)
-const { isValidHeaderName } = __nccwpck_require__(6374)
+const { URLSerializer } = __nccwpck_require__(6398)
+const { isValidHeaderName } = __nccwpck_require__(142)
 
 /**
  * @see https://url.spec.whatwg.org/#concept-url-equals
@@ -58076,7 +58480,7 @@ module.exports = {
 
 /***/ }),
 
-/***/ 2138:
+/***/ 9874:
 /***/ ((module) => {
 
 
@@ -58095,14 +58499,14 @@ module.exports = {
 
 /***/ }),
 
-/***/ 1079:
+/***/ 7967:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
-const { parseSetCookie } = __nccwpck_require__(1008)
-const { stringify } = __nccwpck_require__(4695)
-const { webidl } = __nccwpck_require__(7481)
+const { parseSetCookie } = __nccwpck_require__(8632)
+const { stringify } = __nccwpck_require__(2415)
+const { webidl } = __nccwpck_require__(769)
 
 const globalHeadersBrandCheck = (arg) => webidl.brandCheck(arg, webidl.util.MakeTypeAssertion(globalThis.Headers))
 const undiciHeadersBrandCheck = (arg) => webidl.brandCheck(arg, webidl.is.Headers)
@@ -58313,14 +58717,14 @@ module.exports = {
 
 /***/ }),
 
-/***/ 1008:
+/***/ 8632:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
-const { collectASequenceOfCodePointsFast } = __nccwpck_require__(1398)
-const { maxNameValuePairSize, maxAttributeValueSize } = __nccwpck_require__(2138)
-const { isCTLExcludingHtab } = __nccwpck_require__(4695)
+const { collectASequenceOfCodePointsFast } = __nccwpck_require__(2222)
+const { maxNameValuePairSize, maxAttributeValueSize } = __nccwpck_require__(9874)
+const { isCTLExcludingHtab } = __nccwpck_require__(2415)
 const assert = __nccwpck_require__(4589)
 
 /**
@@ -58638,7 +59042,7 @@ module.exports = {
 
 /***/ }),
 
-/***/ 4695:
+/***/ 2415:
 /***/ ((module) => {
 
 
@@ -59016,13 +59420,13 @@ module.exports = {
 
 /***/ }),
 
-/***/ 181:
+/***/ 4925:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 const buffer = __nccwpck_require__(4573)
 const { Transform } = __nccwpck_require__(7075)
-const { isASCIINumber, isValidLastEventId } = __nccwpck_require__(7961)
+const { isASCIINumber, isValidLastEventId } = __nccwpck_require__(9569)
 
 /**
  * @type {number[]} BOM
@@ -59598,24 +60002,24 @@ module.exports = {
 
 /***/ }),
 
-/***/ 5187:
+/***/ 2488:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
 const { pipeline } = __nccwpck_require__(7075)
-const { fetching } = __nccwpck_require__(6564)
-const { webidl } = __nccwpck_require__(7481)
-const { EventSourceStream } = __nccwpck_require__(181)
-const { parseMIMEType } = __nccwpck_require__(198)
-const { createFastMessageEvent } = __nccwpck_require__(2598)
-const { isNetworkError } = __nccwpck_require__(205)
-const { cloneRequest } = __nccwpck_require__(9385)
-const { isValidHeaderValue, kEnumerableProperty } = __nccwpck_require__(8085)
-const { environmentSettingsObject } = __nccwpck_require__(6374)
-const { createPotentialCORSRequest } = __nccwpck_require__(7961)
-const { getGlobalDispatcher } = __nccwpck_require__(2335)
-const { isomorphicDecode } = __nccwpck_require__(1398)
+const { fetching } = __nccwpck_require__(7532)
+const { webidl } = __nccwpck_require__(769)
+const { EventSourceStream } = __nccwpck_require__(4925)
+const { parseMIMEType } = __nccwpck_require__(6398)
+const { createFastMessageEvent } = __nccwpck_require__(1278)
+const { isNetworkError } = __nccwpck_require__(3317)
+const { cloneRequest } = __nccwpck_require__(9697)
+const { isValidHeaderValue, kEnumerableProperty } = __nccwpck_require__(2698)
+const { environmentSettingsObject } = __nccwpck_require__(142)
+const { createPotentialCORSRequest } = __nccwpck_require__(9569)
+const { getGlobalDispatcher } = __nccwpck_require__(5367)
+const { isomorphicDecode } = __nccwpck_require__(2222)
 
 const textEncoder = new TextEncoder()
 
@@ -60152,12 +60556,12 @@ module.exports = {
 
 /***/ }),
 
-/***/ 7961:
+/***/ 9569:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
-const { makeRequest } = __nccwpck_require__(9385)
+const { makeRequest } = __nccwpck_require__(9697)
 
 /**
  * Checks if the given value is a valid LastEventId.
@@ -60219,26 +60623,26 @@ module.exports = {
 
 /***/ }),
 
-/***/ 7453:
+/***/ 786:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
-const util = __nccwpck_require__(8085)
+const util = __nccwpck_require__(2698)
 const {
   readableStreamClose,
   fullyReadBody,
   extractMimeType
-} = __nccwpck_require__(6374)
-const { FormData, setFormDataState, getFormDataBoundary } = __nccwpck_require__(6512)
-const { webidl } = __nccwpck_require__(7481)
+} = __nccwpck_require__(142)
+const { FormData, setFormDataState, getFormDataBoundary } = __nccwpck_require__(8280)
+const { webidl } = __nccwpck_require__(769)
 const assert = __nccwpck_require__(4589)
 const { isErrored, isDisturbed } = __nccwpck_require__(7075)
 const { isUint8Array } = __nccwpck_require__(3429)
-const { serializeAMimeType } = __nccwpck_require__(198)
-const { multipartFormDataParser } = __nccwpck_require__(8974)
-const { parseJSONFromBytes } = __nccwpck_require__(1398)
-const { utf8DecodeBytes } = __nccwpck_require__(1462)
+const { serializeAMimeType } = __nccwpck_require__(6398)
+const { multipartFormDataParser } = __nccwpck_require__(1302)
+const { parseJSONFromBytes } = __nccwpck_require__(2222)
+const { utf8DecodeBytes } = __nccwpck_require__(6830)
 const { ReadableStreamTee } = __nccwpck_require__(7830)
 
 const textEncoder = new TextEncoder()
@@ -60809,7 +61213,7 @@ module.exports = {
 
 /***/ }),
 
-/***/ 4217:
+/***/ 5489:
 /***/ ((module) => {
 
 
@@ -60947,13 +61351,13 @@ module.exports = {
 
 /***/ }),
 
-/***/ 198:
+/***/ 6398:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
 const assert = __nccwpck_require__(4589)
-const { asciiLowercase, forgivingBase64, collectASequenceOfCodePoints, collectASequenceOfCodePointsFast, isomorphicDecode, removeASCIIWhitespace, removeChars } = __nccwpck_require__(1398)
+const { asciiLowercase, forgivingBase64, collectASequenceOfCodePoints, collectASequenceOfCodePointsFast, isomorphicDecode, removeASCIIWhitespace, removeChars } = __nccwpck_require__(2222)
 
 const encoder = new TextEncoder()
 
@@ -61550,17 +61954,17 @@ module.exports = {
 
 /***/ }),
 
-/***/ 8974:
+/***/ 1302:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
-const { bufferToLowerCasedHeaderName } = __nccwpck_require__(8085)
-const { HTTP_TOKEN_CODEPOINTS } = __nccwpck_require__(198)
-const { makeEntry } = __nccwpck_require__(6512)
-const { webidl } = __nccwpck_require__(7481)
+const { bufferToLowerCasedHeaderName } = __nccwpck_require__(2698)
+const { HTTP_TOKEN_CODEPOINTS } = __nccwpck_require__(6398)
+const { makeEntry } = __nccwpck_require__(8280)
+const { webidl } = __nccwpck_require__(769)
 const assert = __nccwpck_require__(4589)
-const { isomorphicDecode } = __nccwpck_require__(1398)
+const { isomorphicDecode } = __nccwpck_require__(2222)
 
 const dd = Buffer.from('--')
 const decoder = new TextDecoder()
@@ -62151,16 +62555,16 @@ module.exports = {
 
 /***/ }),
 
-/***/ 6512:
+/***/ 8280:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
-const { iteratorMixin } = __nccwpck_require__(6374)
-const { kEnumerableProperty } = __nccwpck_require__(8085)
-const { webidl } = __nccwpck_require__(7481)
+const { iteratorMixin } = __nccwpck_require__(142)
+const { kEnumerableProperty } = __nccwpck_require__(2698)
+const { webidl } = __nccwpck_require__(769)
 const nodeUtil = __nccwpck_require__(7975)
-const { runtimeFeatures } = __nccwpck_require__(8123)
+const { runtimeFeatures } = __nccwpck_require__(6659)
 
 const random = runtimeFeatures.has('crypto')
   ? (__nccwpck_require__(7598).randomInt)
@@ -62319,19 +62723,12 @@ class FormData {
   }
 
   [nodeUtil.inspect.custom] (depth, options) {
-    const state = this.#state.reduce((a, b) => {
-      if (a[b.name]) {
-        if (Array.isArray(a[b.name])) {
-          a[b.name].push(b.value)
-        } else {
-          a[b.name] = [a[b.name], b.value]
-        }
-      } else {
-        a[b.name] = b.value
-      }
-
-      return a
-    }, { __proto__: null })
+    const state = Object.groupBy(this.#state, ({ name }) => name)
+    for (const [name, entries] of Object.entries(state)) {
+      state[name] = entries.length === 1
+        ? entries[0].value
+        : entries.map(({ value }) => value)
+    }
 
     options.depth ??= depth
     options.colors ??= true
@@ -62430,7 +62827,7 @@ module.exports = { FormData, makeEntry, setFormDataState, getFormDataBoundary }
 
 /***/ }),
 
-/***/ 5229:
+/***/ 3685:
 /***/ ((module) => {
 
 
@@ -62477,21 +62874,21 @@ module.exports = {
 
 /***/ }),
 
-/***/ 742:
+/***/ 9406:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 // https://github.com/Ethan-Arrowood/undici-fetch
 
 
 
-const { kConstruct } = __nccwpck_require__(1737)
-const { kEnumerableProperty, setHeader } = __nccwpck_require__(8085)
+const { kConstruct } = __nccwpck_require__(4177)
+const { kEnumerableProperty, setHeader } = __nccwpck_require__(2698)
 const {
   iteratorMixin,
   isValidHeaderName,
   isValidHeaderValue
-} = __nccwpck_require__(6374)
-const { webidl } = __nccwpck_require__(7481)
+} = __nccwpck_require__(142)
+const { webidl } = __nccwpck_require__(769)
 const assert = __nccwpck_require__(4589)
 const util = __nccwpck_require__(7975)
 
@@ -63206,7 +63603,7 @@ module.exports = {
 
 /***/ }),
 
-/***/ 6564:
+/***/ 7532:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 // https://github.com/Ethan-Arrowood/undici-fetch
@@ -63220,9 +63617,9 @@ const {
   makeResponse,
   fromInnerResponse,
   getResponseState
-} = __nccwpck_require__(205)
-const { HeadersList } = __nccwpck_require__(742)
-const { Request, cloneRequest, getRequestDispatcher, getRequestState, removeRequestAbortListener } = __nccwpck_require__(9385)
+} = __nccwpck_require__(3317)
+const { HeadersList } = __nccwpck_require__(9406)
+const { Request, cloneRequest, getRequestDispatcher, getRequestState, removeRequestAbortListener } = __nccwpck_require__(9697)
 const zlib = __nccwpck_require__(8522)
 const {
   makePolicyContainer,
@@ -63257,26 +63654,26 @@ const {
   hasAuthenticationEntry,
   includesCredentials,
   isTraversableNavigable
-} = __nccwpck_require__(6374)
+} = __nccwpck_require__(142)
 const assert = __nccwpck_require__(4589)
-const { safelyExtractBody, extractBody } = __nccwpck_require__(7453)
+const { safelyExtractBody, extractBody } = __nccwpck_require__(786)
 const {
   redirectStatusSet,
   nullBodyStatus,
   safeMethodsSet,
   requestBodyHeader,
   subresourceSet
-} = __nccwpck_require__(4217)
+} = __nccwpck_require__(5489)
 const EE = __nccwpck_require__(8474)
 const { Readable, pipeline, finished, isErrored, isReadable } = __nccwpck_require__(7075)
-const { addAbortListener, bufferToLowerCasedHeaderName } = __nccwpck_require__(8085)
-const { SocketError } = __nccwpck_require__(8953)
-const { dataURLProcessor, serializeAMimeType, minimizeSupportedMimeType } = __nccwpck_require__(198)
-const { getGlobalDispatcher } = __nccwpck_require__(2335)
-const { webidl } = __nccwpck_require__(7481)
+const { addAbortListener, bufferToLowerCasedHeaderName } = __nccwpck_require__(2698)
+const { SocketError, InformationalError } = __nccwpck_require__(9377)
+const { dataURLProcessor, serializeAMimeType, minimizeSupportedMimeType } = __nccwpck_require__(6398)
+const { getGlobalDispatcher } = __nccwpck_require__(5367)
+const { webidl } = __nccwpck_require__(769)
 const { STATUS_CODES } = __nccwpck_require__(7067)
-const { bytesMatch } = __nccwpck_require__(7012)
-const { isomorphicEncode } = __nccwpck_require__(1398)
+const { bytesMatch } = __nccwpck_require__(5100)
+const { isomorphicEncode } = __nccwpck_require__(2222)
 
 const GET_OR_HEAD = ['GET', 'HEAD']
 
@@ -65544,6 +65941,10 @@ async function httpNetworkFetch (
               }
             }
 
+            // The response will be exposed without a body, so any content the
+            // server sends is disregarded (see main fetch step 19).
+            this.nullBodyStatus = nullBodyStatus.includes(status)
+
             this.body = new Readable({ read: () => controller.resume() })
 
             const onError = (err) => this.onResponseError(controller, err)
@@ -65563,6 +65964,14 @@ async function httpNetworkFetch (
           },
 
           onResponseData (controller, chunk) {
+            if (this.nullBodyStatus) {
+              // The server sent content in a response that must not have any.
+              // Nobody can read it, so close the connection instead of waiting
+              // for the server to finish sending it.
+              controller.abort(new InformationalError('response with null body status has content'))
+              return
+            }
+
             if (fetchParams.controller.dump) {
               return
             }
@@ -65600,6 +66009,13 @@ async function httpNetworkFetch (
           onResponseError (controller, error) {
             if (this.abort) {
               fetchParams.controller.off('terminated', this.abort)
+            }
+
+            if (this.nullBodyStatus) {
+              // The response has no body, so a failure while receiving the
+              // disregarded content must not turn it into a network error.
+              this.body?.destroy()
+              return
             }
 
             if (
@@ -65664,22 +66080,22 @@ module.exports = {
 
 /***/ }),
 
-/***/ 9385:
+/***/ 9697:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 /* globals AbortController */
 
 
 
-const { extractBody, mixinBody, cloneBody, bodyUnusable } = __nccwpck_require__(7453)
-const { Headers, fill: fillHeaders, HeadersList, setHeadersGuard, getHeadersGuard, setHeadersList, getHeadersList } = __nccwpck_require__(742)
-const util = __nccwpck_require__(8085)
+const { extractBody, mixinBody, cloneBody, bodyUnusable } = __nccwpck_require__(786)
+const { Headers, fill: fillHeaders, HeadersList, setHeadersGuard, getHeadersGuard, setHeadersList, getHeadersList } = __nccwpck_require__(9406)
+const util = __nccwpck_require__(2698)
 const nodeUtil = __nccwpck_require__(7975)
 const {
   isValidHTTPToken,
   sameOrigin,
   environmentSettingsObject
-} = __nccwpck_require__(6374)
+} = __nccwpck_require__(142)
 const {
   forbiddenMethodsSet,
   corsSafeListedMethodsSet,
@@ -65689,11 +66105,11 @@ const {
   requestCredentials,
   requestCache,
   requestDuplex
-} = __nccwpck_require__(4217)
+} = __nccwpck_require__(5489)
 const { kEnumerableProperty, normalizedMethodRecordsBase, normalizedMethodRecords } = util
-const { webidl } = __nccwpck_require__(7481)
-const { URLSerializer } = __nccwpck_require__(198)
-const { kConstruct } = __nccwpck_require__(1737)
+const { webidl } = __nccwpck_require__(769)
+const { URLSerializer } = __nccwpck_require__(6398)
+const { kConstruct } = __nccwpck_require__(4177)
 const assert = __nccwpck_require__(4589)
 
 const requestFinalizer = new FinalizationRegistry(({ signal, reference }) => {
@@ -66788,14 +67204,14 @@ module.exports = {
 
 /***/ }),
 
-/***/ 205:
+/***/ 3317:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
-const { Headers, HeadersList, fill, getHeadersGuard, setHeadersGuard, setHeadersList } = __nccwpck_require__(742)
-const { extractBody, cloneBody, mixinBody, streamRegistry, bodyUnusable } = __nccwpck_require__(7453)
-const util = __nccwpck_require__(8085)
+const { Headers, HeadersList, fill, getHeadersGuard, setHeadersGuard, setHeadersList } = __nccwpck_require__(9406)
+const { extractBody, cloneBody, mixinBody, streamRegistry, bodyUnusable } = __nccwpck_require__(786)
+const util = __nccwpck_require__(2698)
 const nodeUtil = __nccwpck_require__(7975)
 const { kEnumerableProperty } = util
 const {
@@ -66804,16 +67220,16 @@ const {
   isAborted,
   isErrorLike,
   environmentSettingsObject: relevantRealm
-} = __nccwpck_require__(6374)
+} = __nccwpck_require__(142)
 const {
   redirectStatusSet,
   nullBodyStatus
-} = __nccwpck_require__(4217)
-const { webidl } = __nccwpck_require__(7481)
-const { URLSerializer } = __nccwpck_require__(198)
-const { kConstruct } = __nccwpck_require__(1737)
+} = __nccwpck_require__(5489)
+const { webidl } = __nccwpck_require__(769)
+const { URLSerializer } = __nccwpck_require__(6398)
+const { kConstruct } = __nccwpck_require__(4177)
 const assert = __nccwpck_require__(4589)
-const { isomorphicEncode, serializeJavascriptValueToJSONString } = __nccwpck_require__(1398)
+const { isomorphicEncode, serializeJavascriptValueToJSONString } = __nccwpck_require__(2222)
 
 const textEncoder = new TextEncoder('utf-8')
 let getResponseHeaders, setResponseHeaders, getResponseState, setResponseState
@@ -67433,22 +67849,22 @@ module.exports = {
 
 /***/ }),
 
-/***/ 6374:
+/***/ 142:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
 const { Transform } = __nccwpck_require__(7075)
 const zlib = __nccwpck_require__(8522)
-const { redirectStatusSet, referrerPolicyTokens, badPortsSet } = __nccwpck_require__(4217)
-const { getGlobalOrigin } = __nccwpck_require__(5229)
-const { collectAnHTTPQuotedString, parseMIMEType } = __nccwpck_require__(198)
+const { redirectStatusSet, referrerPolicyTokens, badPortsSet } = __nccwpck_require__(5489)
+const { getGlobalOrigin } = __nccwpck_require__(3685)
+const { collectAnHTTPQuotedString, parseMIMEType } = __nccwpck_require__(6398)
 const { performance } = __nccwpck_require__(643)
-const { isValidHTTPToken, normalizedMethodRecordsBase } = __nccwpck_require__(8085)
+const { isValidHTTPToken, normalizedMethodRecordsBase } = __nccwpck_require__(2698)
 const assert = __nccwpck_require__(4589)
 const { isUint8Array } = __nccwpck_require__(3429)
-const { webidl } = __nccwpck_require__(7481)
-const { isomorphicEncode, collectASequenceOfCodePoints, removeChars } = __nccwpck_require__(1398)
+const { webidl } = __nccwpck_require__(769)
+const { isomorphicEncode, collectASequenceOfCodePoints, removeChars } = __nccwpck_require__(2222)
 
 function responseURL (response) {
   // https://fetch.spec.whatwg.org/#responses
@@ -67998,7 +68414,7 @@ function stripURLForReferrer (url, originOnly = false) {
   return url
 }
 
-const isPotentialleTrustworthyIPv4 = RegExp.prototype.test
+const isPotentiallyTrustworthyIPv4 = RegExp.prototype.test
   .bind(/^127\.(?:(?:25[0-5]|2[0-4]\d|1\d\d|[1-9]\d|\d)\.){2}(?:25[0-5]|2[0-4]\d|1\d\d|[1-9]\d|\d)$/)
 
 const isPotentiallyTrustworthyIPv6 = RegExp.prototype.test
@@ -68021,7 +68437,7 @@ function isOriginIPPotentiallyTrustworthy (origin) {
   }
 
   // IPv4
-  return isPotentialleTrustworthyIPv4(origin)
+  return isPotentiallyTrustworthyIPv4(origin)
 }
 
 /**
@@ -68970,13 +69386,13 @@ module.exports = {
 
 /***/ }),
 
-/***/ 1398:
+/***/ 2222:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
 const assert = __nccwpck_require__(4589)
-const { utf8DecodeBytes } = __nccwpck_require__(1462)
+const { utf8DecodeBytes } = __nccwpck_require__(6830)
 
 /**
  * @param {(char: string) => boolean} condition
@@ -69221,14 +69637,14 @@ module.exports = {
 
 /***/ }),
 
-/***/ 7012:
+/***/ 5100:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
 const assert = __nccwpck_require__(4589)
-const { runtimeFeatures } = __nccwpck_require__(8123)
-const { asciiLowercase } = __nccwpck_require__(1398)
+const { runtimeFeatures } = __nccwpck_require__(6659)
+const { asciiLowercase } = __nccwpck_require__(2222)
 
 /**
  * @typedef {object} Metadata
@@ -69535,7 +69951,7 @@ module.exports = {
 
 /***/ }),
 
-/***/ 7481:
+/***/ 769:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
@@ -70534,20 +70950,20 @@ module.exports = {
 
 /***/ }),
 
-/***/ 7107:
+/***/ 8075:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
-const { uid, states, sentCloseFrameState, emptyBuffer, opcodes } = __nccwpck_require__(946)
-const { parseExtensions, isClosed, isClosing, isEstablished, isConnecting, validateCloseCodeAndReason } = __nccwpck_require__(6831)
-const { makeRequest } = __nccwpck_require__(9385)
-const { fetching } = __nccwpck_require__(6564)
-const { Headers, getHeadersList } = __nccwpck_require__(742)
-const { getDecodeSplit } = __nccwpck_require__(6374)
-const { WebsocketFrameSend } = __nccwpck_require__(8250)
+const { uid, states, sentCloseFrameState, emptyBuffer, opcodes } = __nccwpck_require__(6666)
+const { parseExtensions, isClosed, isClosing, isEstablished, isConnecting, validateCloseCodeAndReason } = __nccwpck_require__(1383)
+const { makeRequest } = __nccwpck_require__(9697)
+const { fetching } = __nccwpck_require__(7532)
+const { Headers, getHeadersList } = __nccwpck_require__(9406)
+const { getDecodeSplit } = __nccwpck_require__(142)
+const { WebsocketFrameSend } = __nccwpck_require__(3666)
 const assert = __nccwpck_require__(4589)
-const { runtimeFeatures } = __nccwpck_require__(8123)
+const { runtimeFeatures } = __nccwpck_require__(6659)
 
 const crypto = runtimeFeatures.has('crypto')
   ? __nccwpck_require__(7598)
@@ -70891,7 +71307,7 @@ module.exports = {
 
 /***/ }),
 
-/***/ 946:
+/***/ 6666:
 /***/ ((module) => {
 
 
@@ -71024,14 +71440,14 @@ module.exports = {
 
 /***/ }),
 
-/***/ 2598:
+/***/ 1278:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
-const { webidl } = __nccwpck_require__(7481)
-const { kEnumerableProperty } = __nccwpck_require__(8085)
-const { kConstruct } = __nccwpck_require__(1737)
+const { webidl } = __nccwpck_require__(769)
+const { kEnumerableProperty } = __nccwpck_require__(2698)
+const { kConstruct } = __nccwpck_require__(4177)
 
 let createFastMessageEvent
 
@@ -71379,13 +71795,13 @@ module.exports = {
 
 /***/ }),
 
-/***/ 8250:
+/***/ 3666:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
-const { runtimeFeatures } = __nccwpck_require__(8123)
-const { maxUnsigned16Bit, opcodes } = __nccwpck_require__(946)
+const { runtimeFeatures } = __nccwpck_require__(6659)
+const { maxUnsigned16Bit, opcodes } = __nccwpck_require__(6666)
 
 const BUFFER_SIZE = 8 * 1024
 
@@ -71513,14 +71929,14 @@ module.exports = {
 
 /***/ }),
 
-/***/ 3655:
+/***/ 2543:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
 const { createInflateRaw, Z_DEFAULT_WINDOWBITS } = __nccwpck_require__(8522)
-const { isValidClientWindowBits } = __nccwpck_require__(6831)
-const { MessageSizeExceededError } = __nccwpck_require__(8953)
+const { isValidClientWindowBits } = __nccwpck_require__(1383)
+const { MessageSizeExceededError } = __nccwpck_require__(9377)
 
 const tail = Buffer.from([0x00, 0x00, 0xff, 0xff])
 const kBuffer = Symbol('kBuffer')
@@ -71625,14 +72041,14 @@ module.exports = { PerMessageDeflate }
 
 /***/ }),
 
-/***/ 5194:
+/***/ 4802:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
 const { Writable } = __nccwpck_require__(7075)
 const assert = __nccwpck_require__(4589)
-const { parserStates, opcodes, states, emptyBuffer, sentCloseFrameState } = __nccwpck_require__(946)
+const { parserStates, opcodes, states, emptyBuffer, sentCloseFrameState } = __nccwpck_require__(6666)
 const {
   isValidStatusCode,
   isValidOpcode,
@@ -71641,12 +72057,12 @@ const {
   isControlFrame,
   isTextBinaryFrame,
   isContinuationFrame
-} = __nccwpck_require__(6831)
-const { failWebsocketConnection } = __nccwpck_require__(7107)
-const { WebsocketFrameSend } = __nccwpck_require__(8250)
-const { PerMessageDeflate } = __nccwpck_require__(3655)
-const { MessageSizeExceededError } = __nccwpck_require__(8953)
-const { defaultWebSocketMaxFragments, defaultWebSocketMaxPayloadSize } = __nccwpck_require__(6909)
+} = __nccwpck_require__(1383)
+const { failWebsocketConnection } = __nccwpck_require__(8075)
+const { WebsocketFrameSend } = __nccwpck_require__(3666)
+const { PerMessageDeflate } = __nccwpck_require__(2543)
+const { MessageSizeExceededError } = __nccwpck_require__(9377)
+const { defaultWebSocketMaxFragments, defaultWebSocketMaxPayloadSize } = __nccwpck_require__(7861)
 
 // This code was influenced by ws released under the MIT license.
 // Copyright (c) 2011 Einar Otto Stangvik <einaros@gmail.com>
@@ -72162,14 +72578,14 @@ module.exports = {
 
 /***/ }),
 
-/***/ 8222:
+/***/ 9606:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
-const { WebsocketFrameSend } = __nccwpck_require__(8250)
-const { opcodes, sendHints } = __nccwpck_require__(946)
-const FixedQueue = __nccwpck_require__(4006)
+const { WebsocketFrameSend } = __nccwpck_require__(3666)
+const { opcodes, sendHints } = __nccwpck_require__(6666)
+const FixedQueue = __nccwpck_require__(2062)
 
 /**
  * @typedef {object} SendQueueNode
@@ -72278,15 +72694,15 @@ module.exports = { SendQueue }
 
 /***/ }),
 
-/***/ 4389:
+/***/ 909:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
-const { webidl } = __nccwpck_require__(7481)
-const { validateCloseCodeAndReason } = __nccwpck_require__(6831)
-const { kConstruct } = __nccwpck_require__(1737)
-const { kEnumerableProperty } = __nccwpck_require__(8085)
+const { webidl } = __nccwpck_require__(769)
+const { validateCloseCodeAndReason } = __nccwpck_require__(1383)
+const { kConstruct } = __nccwpck_require__(4177)
+const { kEnumerableProperty } = __nccwpck_require__(2698)
 
 function createInheritableDOMException () {
   // https://github.com/nodejs/node/issues/59677
@@ -72392,23 +72808,23 @@ module.exports = { WebSocketError, createUnvalidatedWebSocketError }
 
 /***/ }),
 
-/***/ 9843:
+/***/ 6747:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
 const { addAbortListener } = __nccwpck_require__(8474)
-const { environmentSettingsObject, readableStreamClose } = __nccwpck_require__(6374)
-const { states, opcodes, sentCloseFrameState } = __nccwpck_require__(946)
-const { webidl } = __nccwpck_require__(7481)
-const { getURLRecord, isValidSubprotocol, isEstablished, utf8Decode } = __nccwpck_require__(6831)
-const { establishWebSocketConnection, failWebsocketConnection, closeWebSocketConnection } = __nccwpck_require__(7107)
-const { channels } = __nccwpck_require__(380)
-const { WebsocketFrameSend } = __nccwpck_require__(8250)
-const { ByteParser } = __nccwpck_require__(5194)
-const { WebSocketError, createUnvalidatedWebSocketError } = __nccwpck_require__(4389)
-const { kEnumerableProperty } = __nccwpck_require__(8085)
-const { utf8DecodeBytes } = __nccwpck_require__(1462)
+const { environmentSettingsObject, readableStreamClose } = __nccwpck_require__(142)
+const { states, opcodes, sentCloseFrameState } = __nccwpck_require__(6666)
+const { webidl } = __nccwpck_require__(769)
+const { getURLRecord, isValidSubprotocol, isEstablished, utf8Decode } = __nccwpck_require__(1383)
+const { establishWebSocketConnection, failWebsocketConnection, closeWebSocketConnection } = __nccwpck_require__(8075)
+const { channels } = __nccwpck_require__(2260)
+const { WebsocketFrameSend } = __nccwpck_require__(3666)
+const { ByteParser } = __nccwpck_require__(4802)
+const { WebSocketError, createUnvalidatedWebSocketError } = __nccwpck_require__(909)
+const { kEnumerableProperty } = __nccwpck_require__(2698)
+const { utf8DecodeBytes } = __nccwpck_require__(6830)
 
 let emittedExperimentalWarning = false
 
@@ -72910,15 +73326,15 @@ module.exports = { WebSocketStream }
 
 /***/ }),
 
-/***/ 6831:
+/***/ 1383:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
-const { states, opcodes } = __nccwpck_require__(946)
+const { states, opcodes } = __nccwpck_require__(6666)
 const { isUtf8 } = __nccwpck_require__(4573)
-const { removeHTTPWhitespace } = __nccwpck_require__(198)
-const { collectASequenceOfCodePointsFast } = __nccwpck_require__(1398)
+const { removeHTTPWhitespace } = __nccwpck_require__(6398)
+const { collectASequenceOfCodePointsFast } = __nccwpck_require__(2222)
 
 /**
  * @param {number} readyState
@@ -73264,16 +73680,16 @@ module.exports = {
 
 /***/ }),
 
-/***/ 7568:
+/***/ 6072:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
 const { isArrayBuffer } = __nccwpck_require__(3429)
-const { webidl } = __nccwpck_require__(7481)
-const { URLSerializer } = __nccwpck_require__(198)
-const { environmentSettingsObject } = __nccwpck_require__(6374)
-const { staticPropertyDescriptors, states, sentCloseFrameState, sendHints, opcodes } = __nccwpck_require__(946)
+const { webidl } = __nccwpck_require__(769)
+const { URLSerializer } = __nccwpck_require__(6398)
+const { environmentSettingsObject } = __nccwpck_require__(142)
+const { staticPropertyDescriptors, states, sentCloseFrameState, sendHints, opcodes } = __nccwpck_require__(6666)
 const {
   isConnecting,
   isEstablished,
@@ -73284,15 +73700,15 @@ const {
   utf8Decode,
   toArrayBuffer,
   getURLRecord
-} = __nccwpck_require__(6831)
-const { establishWebSocketConnection, closeWebSocketConnection, failWebsocketConnection } = __nccwpck_require__(7107)
-const { ByteParser } = __nccwpck_require__(5194)
-const { kEnumerableProperty } = __nccwpck_require__(8085)
-const { getGlobalDispatcher } = __nccwpck_require__(2335)
-const { ErrorEvent, CloseEvent, createFastMessageEvent } = __nccwpck_require__(2598)
-const { SendQueue } = __nccwpck_require__(8222)
-const { WebsocketFrameSend } = __nccwpck_require__(8250)
-const { channels } = __nccwpck_require__(380)
+} = __nccwpck_require__(1383)
+const { establishWebSocketConnection, closeWebSocketConnection, failWebsocketConnection } = __nccwpck_require__(8075)
+const { ByteParser } = __nccwpck_require__(4802)
+const { kEnumerableProperty } = __nccwpck_require__(2698)
+const { getGlobalDispatcher } = __nccwpck_require__(5367)
+const { ErrorEvent, CloseEvent, createFastMessageEvent } = __nccwpck_require__(1278)
+const { SendQueue } = __nccwpck_require__(9606)
+const { WebsocketFrameSend } = __nccwpck_require__(3666)
+const { channels } = __nccwpck_require__(2260)
 
 const kRef = Symbol.for('nodejs.ref')
 const kUnref = Symbol.for('nodejs.unref')
@@ -74061,7 +74477,7 @@ module.exports = __WEBPACK_EXTERNAL_createRequire(import.meta.url)("assert");
 
 /***/ }),
 
-/***/ 2562:
+/***/ 181:
 /***/ ((module) => {
 
 module.exports = __WEBPACK_EXTERNAL_createRequire(import.meta.url)("buffer");
@@ -74180,7 +74596,7 @@ module.exports = __WEBPACK_EXTERNAL_createRequire(import.meta.url)("node:net");
 
 /***/ }),
 
-/***/ 4379:
+/***/ 6760:
 /***/ ((module) => {
 
 module.exports = __WEBPACK_EXTERNAL_createRequire(import.meta.url)("node:path");
@@ -80653,7 +81069,7 @@ exports.floatNaN = floatNaN;
 
 /***/ }),
 
-/***/ 3923:
+/***/ 6304:
 /***/ ((__unused_webpack_module, exports, __nccwpck_require__) => {
 
 
@@ -80713,7 +81129,7 @@ var seq = __nccwpck_require__(7220);
 var string = __nccwpck_require__(8130);
 var bool = __nccwpck_require__(9193);
 var float = __nccwpck_require__(6223);
-var int = __nccwpck_require__(3923);
+var int = __nccwpck_require__(6304);
 
 const schema = [
     map.map,
@@ -80816,7 +81232,7 @@ var seq = __nccwpck_require__(7220);
 var string = __nccwpck_require__(8130);
 var bool = __nccwpck_require__(9193);
 var float = __nccwpck_require__(6223);
-var int = __nccwpck_require__(3923);
+var int = __nccwpck_require__(6304);
 var schema = __nccwpck_require__(5494);
 var schema$1 = __nccwpck_require__(7409);
 var binary = __nccwpck_require__(5557);
@@ -80916,7 +81332,7 @@ exports.getTags = getTags;
 
 
 
-var node_buffer = __nccwpck_require__(2562);
+var node_buffer = __nccwpck_require__(181);
 var Scalar = __nccwpck_require__(1091);
 var stringifyString = __nccwpck_require__(7751);
 
@@ -86153,8 +86569,8 @@ function getIDToken(aud) {
  */
 
 //# sourceMappingURL=core.js.map
-// EXTERNAL MODULE: ./node_modules/.pnpm/undici@8.12.4/node_modules/undici/index.js
-var node_modules_undici = __nccwpck_require__(7686);
+// EXTERNAL MODULE: ./node_modules/.pnpm/undici@8.13.1/node_modules/undici/index.js
+var node_modules_undici = __nccwpck_require__(6126);
 // EXTERNAL MODULE: ./node_modules/.pnpm/yaml@2.9.1/node_modules/yaml/dist/index.js
 var dist = __nccwpck_require__(8009);
 ;// CONCATENATED MODULE: ./src/utils.ts
@@ -90825,12 +91241,38 @@ function getOnlyFiles() {
         .flatMap((pattern) => (0,external_fs_namespaceObject.globSync)(pattern))
         .filter((file) => (0,external_fs_namespaceObject.statSync)(file).isFile());
 }
+const DEFAULT_CONFIG_FILE = 'axe-linter.yml';
+function errorMessage(error) {
+    return error instanceof Error ? error.message : String(error);
+}
+function readConfig(path) {
+    const parsedConfig = (0,dist/* parse */.qg)((0,external_fs_namespaceObject.readFileSync)(path, 'utf8'));
+    return parsedConfig && typeof parsedConfig === 'object' ? parsedConfig : {};
+}
+function loadConfig(core, configFile) {
+    if (configFile) {
+        try {
+            return readConfig(configFile);
+        }
+        catch (error) {
+            throw new Error(`Unable to load config file "${configFile}": ${errorMessage(error)}`, { cause: error });
+        }
+    }
+    try {
+        return readConfig(DEFAULT_CONFIG_FILE);
+    }
+    catch (error) {
+        core.debug(`Error loading ${DEFAULT_CONFIG_FILE} no config found or invalid config: ${errorMessage(error)}`);
+        return {};
+    }
+}
 async function run(core) {
     try {
         const inputs = {
             githubToken: core.getInput('github_token', { required: true }),
             apiKey: core.getInput('api_key', { required: true }),
-            axeLinterUrl: core.getInput('axe_linter_url')
+            axeLinterUrl: core.getInput('axe_linter_url'),
+            configFile: core.getInput('config_file')
         };
         // Remove trailing slash if present
         inputs.axeLinterUrl = inputs.axeLinterUrl.replace(/\/$/, '');
@@ -90843,24 +91285,7 @@ async function run(core) {
             await writeStepSummary(core, buildSummaryMarkdown({ results: [], totalErrors: 0 }));
             return;
         }
-        // Load linter config if exists
-        let linterConfig = {};
-        try {
-            const configFile = (0,external_fs_namespaceObject.readFileSync)('axe-linter.yml', 'utf8');
-            const parsedConfig = (0,dist/* parse */.qg)(configFile);
-            if (parsedConfig && typeof parsedConfig === 'object') {
-                linterConfig = parsedConfig;
-            }
-        }
-        catch (error) {
-            if (error instanceof Error) {
-                core.debug(`Error loading axe-linter.yml no config found or invalid config: ${error.message}`);
-            }
-            else {
-                core.debug('Error loading axe-linter.yml no config found or invalid config: ' +
-                    error);
-            }
-        }
+        const linterConfig = loadConfig(core, inputs.configFile);
         // Run linter
         const summary = await lintFiles(filesToLint, inputs.apiKey, inputs.axeLinterUrl, linterConfig);
         await writeStepSummary(core, buildSummaryMarkdown(summary));

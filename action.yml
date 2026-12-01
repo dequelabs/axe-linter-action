@@ -14,6 +14,9 @@ inputs:
     description: axe Linter URL
     required: false
     default: https://axe-linter.deque.com
+  config_file:
+    description: Path to the axe Linter config file, relative to the repository root. Defaults to axe-linter.yml if present. The action fails if a path is given and the file is missing or invalid.
+    required: false
 runs:
   using: 'node24'
   main: 'dist/index.js'

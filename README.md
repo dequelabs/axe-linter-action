@@ -12,6 +12,20 @@ A GitHub Action to lint for any accessibility issues in your pull requests.
 
 **Optional** The URL for the axe-linter API. Defaults to `https://axe-linter.deque.com`.
 
+### `config_file`
+
+**Optional** Path to the axe-linter config file, relative to the repository root. When not set, `axe-linter.yml` is used if it exists; otherwise the default rules apply.
+
+When set, the file must exist and be valid YAML. If it is missing or invalid, the action fails with an error naming the path.
+
+```yaml
+- uses: dequelabs/axe-linter-action@<commit-sha> # v2.x.y
+  with:
+    api_key: ${{ secrets.AXE_LINTER_API_KEY }}
+    github_token: ${{ secrets.GITHUB_TOKEN }}
+    config_file: my-linter-config.yml
+```
+
 \* To request an API key for axe-linter, please visit [accessibility.deque.com/linter-contact-us](https://accessibility.deque.com/linter-contact-us). Once provisioned please visit [https://docs.deque.com/linter/1.0.0/en/axe-linter-api-key](https://docs.deque.com/linter/1.0.0/en/axe-linter-api-key) to get your API key.
 
 ## Example Usage
