@@ -58,18 +58,18 @@ function readConfig(path: string): Record<string, unknown> {
   return parsedConfig && typeof parsedConfig === 'object' ? parsedConfig : {}
 }
 
-function loadConfig(core: Core, configFile: string): Record<string, unknown> {
-  if (configFile) {
-    try {
-      return readConfig(configFile)
-    } catch (error) {
-      throw new Error(
-        `Unable to load config file "${configFile}": ${errorMessage(error)}`,
-        { cause: error }
-      )
-    }
+function loadConfigFile(configFile: string): Record<string, unknown> {
+  try {
+    return readConfig(configFile)
+  } catch (error) {
+    throw new Error(
+      `Unable to load config file "${configFile}": ${errorMessage(error)}`,
+      { cause: error }
+    )
   }
+}
 
+function loadDefaultConfig(core: Core): Record<string, unknown> {
   try {
     return readConfig(DEFAULT_CONFIG_FILE)
   } catch (error) {
@@ -92,6 +92,10 @@ async function run(core: Core): Promise<void> {
     // Remove trailing slash if present
     inputs.axeLinterUrl = inputs.axeLinterUrl.replace(/\/$/, '')
 
+    const explicitConfig = inputs.configFile
+      ? loadConfigFile(inputs.configFile)
+      : undefined
+
     const onlyFiles = getOnlyFiles()
     const filesToLint =
       onlyFiles.length > 0
@@ -107,7 +111,7 @@ async function run(core: Core): Promise<void> {
       return
     }
 
-    const linterConfig = loadConfig(core, inputs.configFile)
+    const linterConfig = explicitConfig ?? loadDefaultConfig(core)
 
     // Run linter
     const summary: LintSummary = await lintFiles(

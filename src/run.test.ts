@@ -303,6 +303,22 @@ describe('run', () => {
       assert.strictEqual(lintFilesMock.mock.callCount(), 0)
     })
 
+    it('should fail when the given path does not exist and there are no files to lint', async () => {
+      setupInputs({ config_file: 'missing.yml' })
+      getChangedFilesMock.mock.mockImplementation(() => Promise.resolve([]))
+      readFileMock.mock.mockImplementation(() => {
+        throw new Error("ENOENT: no such file or directory, open 'missing.yml'")
+      })
+
+      await run(mockCore)
+
+      assert.strictEqual(setFailedMock.mock.callCount(), 1)
+      assert.match(
+        setFailedMock.mock.calls[0].arguments[0],
+        /Unable to load config file "missing\.yml"/
+      )
+    })
+
     it('should fail when the given file is not valid YAML', async () => {
       setupInputs({ config_file: 'broken.yml' })
       getChangedFilesMock.mock.mockImplementation(() =>

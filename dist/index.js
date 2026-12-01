@@ -91249,15 +91249,15 @@ function readConfig(path) {
     const parsedConfig = (0,dist/* parse */.qg)((0,external_fs_namespaceObject.readFileSync)(path, 'utf8'));
     return parsedConfig && typeof parsedConfig === 'object' ? parsedConfig : {};
 }
-function loadConfig(core, configFile) {
-    if (configFile) {
-        try {
-            return readConfig(configFile);
-        }
-        catch (error) {
-            throw new Error(`Unable to load config file "${configFile}": ${errorMessage(error)}`, { cause: error });
-        }
+function loadConfigFile(configFile) {
+    try {
+        return readConfig(configFile);
     }
+    catch (error) {
+        throw new Error(`Unable to load config file "${configFile}": ${errorMessage(error)}`, { cause: error });
+    }
+}
+function loadDefaultConfig(core) {
     try {
         return readConfig(DEFAULT_CONFIG_FILE);
     }
@@ -91276,6 +91276,9 @@ async function run(core) {
         };
         // Remove trailing slash if present
         inputs.axeLinterUrl = inputs.axeLinterUrl.replace(/\/$/, '');
+        const explicitConfig = inputs.configFile
+            ? loadConfigFile(inputs.configFile)
+            : undefined;
         const onlyFiles = getOnlyFiles();
         const filesToLint = onlyFiles.length > 0
             ? onlyFiles
@@ -91285,7 +91288,7 @@ async function run(core) {
             await writeStepSummary(core, buildSummaryMarkdown({ results: [], totalErrors: 0 }));
             return;
         }
-        const linterConfig = loadConfig(core, inputs.configFile);
+        const linterConfig = explicitConfig ?? loadDefaultConfig(core);
         // Run linter
         const summary = await lintFiles(filesToLint, inputs.apiKey, inputs.axeLinterUrl, linterConfig);
         await writeStepSummary(core, buildSummaryMarkdown(summary));
