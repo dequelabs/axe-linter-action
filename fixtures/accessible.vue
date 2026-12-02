@@ -9,5 +9,5 @@
 <script>
 export default {
   name: 'AccessibleComponent'
-};
+}
 </script>
