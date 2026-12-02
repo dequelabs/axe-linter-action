@@ -47,16 +47,54 @@ export function getOnlyFiles(): string[] {
     .filter((file) => statSync(file).isFile())
 }
 
+const DEFAULT_CONFIG_FILE = 'axe-linter.yml'
+
+function errorMessage(error: unknown): string {
+  return error instanceof Error ? error.message : String(error)
+}
+
+function readConfig(path: string): Record<string, unknown> {
+  const parsedConfig = parse(readFileSync(path, 'utf8'))
+  return parsedConfig && typeof parsedConfig === 'object' ? parsedConfig : {}
+}
+
+function loadConfigFile(configFile: string): Record<string, unknown> {
+  try {
+    return readConfig(configFile)
+  } catch (error) {
+    throw new Error(
+      `Unable to load config file "${configFile}": ${errorMessage(error)}`,
+      { cause: error }
+    )
+  }
+}
+
+function loadDefaultConfig(core: Core): Record<string, unknown> {
+  try {
+    return readConfig(DEFAULT_CONFIG_FILE)
+  } catch (error) {
+    core.debug(
+      `Error loading ${DEFAULT_CONFIG_FILE} no config found or invalid config: ${errorMessage(error)}`
+    )
+    return {}
+  }
+}
+
 async function run(core: Core): Promise<void> {
   try {
     const inputs: ActionInputs = {
       githubToken: core.getInput('github_token', { required: true }),
       apiKey: core.getInput('api_key', { required: true }),
-      axeLinterUrl: core.getInput('axe_linter_url')
+      axeLinterUrl: core.getInput('axe_linter_url'),
+      configFile: core.getInput('config_file')
     }
 
     // Remove trailing slash if present
     inputs.axeLinterUrl = inputs.axeLinterUrl.replace(/\/$/, '')
+
+    const explicitConfig = inputs.configFile
+      ? loadConfigFile(inputs.configFile)
+      : undefined
 
     const onlyFiles = getOnlyFiles()
     const filesToLint =
@@ -73,26 +111,7 @@ async function run(core: Core): Promise<void> {
       return
     }
 
-    // Load linter config if exists
-    let linterConfig = {}
-    try {
-      const configFile = readFileSync('axe-linter.yml', 'utf8')
-      const parsedConfig = parse(configFile)
-      if (parsedConfig && typeof parsedConfig === 'object') {
-        linterConfig = parsedConfig
-      }
-    } catch (error) {
-      if (error instanceof Error) {
-        core.debug(
-          `Error loading axe-linter.yml no config found or invalid config: ${error.message}`
-        )
-      } else {
-        core.debug(
-          'Error loading axe-linter.yml no config found or invalid config: ' +
-            error
-        )
-      }
-    }
+    const linterConfig = explicitConfig ?? loadDefaultConfig(core)
 
     // Run linter
     const summary: LintSummary = await lintFiles(

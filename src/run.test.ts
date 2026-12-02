@@ -257,6 +257,86 @@ describe('run', () => {
     )
   })
 
+  describe('config_file input', () => {
+    it('should lint with the config at the given path', async () => {
+      setupInputs({ config_file: 'my-linter-config.yml' })
+      getChangedFilesMock.mock.mockImplementation(() =>
+        Promise.resolve(['test.js'])
+      )
+      const mockConfig = { rules: { 'custom-rule': 'off' } }
+      readFileMock.mock.mockImplementation((path: string) => {
+        if (path === 'my-linter-config.yml') return stringify(mockConfig)
+        if (path === 'axe-linter.yml') return 'rules:\n  default-rule: error'
+        throw new Error('ENOENT')
+      })
+
+      await run(mockCore)
+
+      assert.ok(
+        wasCalledWith(
+          lintFilesMock,
+          ['test.js'],
+          'test-api-key',
+          '',
+          mockConfig
+        )
+      )
+      assert.strictEqual(setFailedMock.mock.callCount(), 0)
+    })
+
+    it('should fail when the given path does not exist', async () => {
+      setupInputs({ config_file: 'missing.yml' })
+      getChangedFilesMock.mock.mockImplementation(() =>
+        Promise.resolve(['test.js'])
+      )
+      readFileMock.mock.mockImplementation(() => {
+        throw new Error("ENOENT: no such file or directory, open 'missing.yml'")
+      })
+
+      await run(mockCore)
+
+      assert.strictEqual(setFailedMock.mock.callCount(), 1)
+      assert.match(
+        setFailedMock.mock.calls[0].arguments[0],
+        /Unable to load config file "missing\.yml"/
+      )
+      assert.strictEqual(lintFilesMock.mock.callCount(), 0)
+    })
+
+    it('should fail when the given path does not exist and there are no files to lint', async () => {
+      setupInputs({ config_file: 'missing.yml' })
+      getChangedFilesMock.mock.mockImplementation(() => Promise.resolve([]))
+      readFileMock.mock.mockImplementation(() => {
+        throw new Error("ENOENT: no such file or directory, open 'missing.yml'")
+      })
+
+      await run(mockCore)
+
+      assert.strictEqual(setFailedMock.mock.callCount(), 1)
+      assert.match(
+        setFailedMock.mock.calls[0].arguments[0],
+        /Unable to load config file "missing\.yml"/
+      )
+    })
+
+    it('should fail when the given file is not valid YAML', async () => {
+      setupInputs({ config_file: 'broken.yml' })
+      getChangedFilesMock.mock.mockImplementation(() =>
+        Promise.resolve(['test.js'])
+      )
+      readFileMock.mock.mockImplementation(() => 'rules: [unclosed')
+
+      await run(mockCore)
+
+      assert.strictEqual(setFailedMock.mock.callCount(), 1)
+      assert.match(
+        setFailedMock.mock.calls[0].arguments[0],
+        /Unable to load config file "broken\.yml"/
+      )
+      assert.strictEqual(lintFilesMock.mock.callCount(), 0)
+    })
+  })
+
   it('should handle linter errors', async () => {
     setupInputs({ axe_linter_url: 'https://test-linter.com' })
 
