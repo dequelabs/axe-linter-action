@@ -32,6 +32,7 @@ jobs:
     # by Copilot to fail since that triggers `sh` instead of `bash` for runs. Setting
     # defaults to bash does not fix it.
     runs-on: ubuntu-24.04
+    timeout-minutes: 15
 
     # You can define any steps you want, and they will run before the agent starts.
     # If you do not check out your code, Copilot will do this for you.
@@ -50,7 +51,7 @@ jobs:
           node-version-file: '.nvmrc'
           cache: 'pnpm'
       - name: Install dependencies
-        run: pnpm install
+        run: pnpm install --frozen-lockfile
       - name: Install actionlint
         run: go install github.com/rhysd/actionlint/cmd/actionlint@latest
       - name: Install Zizmor
